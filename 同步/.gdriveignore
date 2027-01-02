@@ -1,0 +1,30 @@
+# Google Drive 同步忽略规则（rclone --exclude-from 格式，路径统一使用 /）
+# 默认保留整个文件夹（含各子库 .obsidian、skill、hook、词表参考、.agents、.git 等），
+# 仅排除临时文件与系统缓存。
+
+# 根目录及脚本生成的临时文件
+.tmp-*
+.agents/hook/tmp/**
+
+# Python 缓存
+**/__pycache__/**
+**/*.pyc
+**/*.pyo
+
+# 系统与编辑器临时文件
+Thumbs.db
+**/Thumbs.db
+desktop.ini
+**/desktop.ini
+.DS_Store
+**/.DS_Store
+**/*.swp
+**/*~
+
+# 保留 .git 版本库同步上云，确保从云盘下载后可直接继续使用 Git。
+# 如将来不需要同步 .git，可取消下面两行注释：
+# .git/**
+# **/.git/**
+
+# 如果多台设备同时用 Obsidian 打开，不希望同步窗口布局/标签页状态，取消下面注释：
+# **/.obsidian/workspace*.json

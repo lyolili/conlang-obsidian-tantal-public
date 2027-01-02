@@ -1,0 +1,10 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "完成": "checkbox",
+    "": "checkbox",
+    "例句重写": "checkbox"
+  }
+}

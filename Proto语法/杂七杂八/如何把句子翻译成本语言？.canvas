@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"db4d5583a085c7e4","x":-320,"y":-160,"width":250,"height":100,"type":"text","text":"# 1.拆原句\n拆解原句，包括句意、时态等"},
+		{"id":"8af912cc154cdf7e","x":-320,"y":-40,"width":250,"height":160,"type":"text","text":"# 2.选词\n根据拆解后的句子需要选取相应的单词，包括表示时体态等的缀"},
+		{"id":"a67fbac66ed62354","x":-320,"y":140,"width":250,"height":220,"type":"text","text":"# 3.组织句子\n按照本语言的句法（见[[陈述句]] [[特殊语序]] [[名词性从句]] [[形容词性从句]]等）重新排列所需单词，使句子里各个格和主干动词按规则排列"},
+		{"id":"d3614703039939d8","x":-320,"y":380,"width":250,"height":180,"type":"text","text":"# 4.处理格内\n依照[[基本语序]] [[词序]]等处理各个格内的语序。必要时参考[[缩合]]、[[名词链]]等"}
+	],
+	"edges":[
+		{"id":"54b2123323ad3f4a","fromNode":"db4d5583a085c7e4","fromSide":"bottom","toNode":"8af912cc154cdf7e","toSide":"top"},
+		{"id":"fc7ef836c8a2dfdc","fromNode":"8af912cc154cdf7e","fromSide":"bottom","toNode":"a67fbac66ed62354","toSide":"top"},
+		{"id":"b726278b2dbc8e12","fromNode":"a67fbac66ed62354","fromSide":"bottom","toNode":"d3614703039939d8","toSide":"top"}
+	]
+}

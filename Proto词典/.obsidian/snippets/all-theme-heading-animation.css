@@ -1,0 +1,52 @@
+/* Blue Topaz-style heading marker animation for all themes.
+   Applies only in Live Preview editing mode. */
+
+.is-live-preview .cm-line > :is(.cm-header, .cm-widgetBuffer) + .cm-header {
+  display: inline-block;
+}
+
+.is-live-preview .cm-line:not(.cm-active) :is(.cm-header, .cm-widgetBuffer) + .cm-header,
+.is-live-preview .cm-line:not(.cm-active) :is(.cm-header, .cm-widgetBuffer) + .cm-header ~ * {
+  transform: translateX(0ch);
+  transition: transform 333ms;
+}
+
+.is-live-preview .cm-active :is(.cm-header, .cm-widgetBuffer) + .cm-header,
+.is-live-preview .cm-active :is(.cm-header, .cm-widgetBuffer) + .cm-header ~ * {
+  transform: translateX(30px);
+  transition: transform 333ms;
+}
+
+.is-live-preview .cm-active :is(.cm-header) + .cm-widgetBuffer + .cm-html-embed {
+  margin-left: 30px;
+  transition: margin-left 500ms;
+}
+
+.is-live-preview .cm-active :is(.cm-header, .cm-widgetBuffer) + .cm-bracket {
+  margin-left: 30px;
+  transition: margin-left 333ms;
+}
+
+.is-live-preview .cm-line:not(.cm-active) .cm-header:first-of-type {
+  display: none;
+  opacity: 0;
+}
+
+.is-live-preview .cm-active .cm-formatting-header + .cm-header {
+  margin-left: -30px;
+}
+
+.is-live-preview .cm-active .cm-formatting-header ~ .cm-foldPlaceholder {
+  margin-left: 30px;
+  transition: margin-left 333ms;
+}
+
+.is-live-preview .cm-active .cm-header:first-of-type {
+  transform: translateX(0ch);
+  animation: all-theme-heading-marker-pop 333ms;
+}
+
+@keyframes all-theme-heading-marker-pop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

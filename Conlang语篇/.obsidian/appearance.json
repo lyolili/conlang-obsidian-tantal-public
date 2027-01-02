@@ -1,0 +1,16 @@
+{
+  "cssTheme": "Blue Topaz",
+  "theme": "obsidian",
+  "accentColor": "#cc7b7b",
+  "nativeMenus": true,
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "snippetscustom-rainbow-colors",
+    "all-theme-heading-animation"
+  ],
+  "showRibbon": true,
+  "baseFontSize": 15,
+  "baseFontSizeAction": true,
+  "textFontFamily": "",
+  "interfaceFontFamily": ""
+}

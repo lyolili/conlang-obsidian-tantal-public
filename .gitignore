@@ -1,0 +1,21 @@
+# Obsidian 窗口与工作区状态（频繁变动，无需版本控制）
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/workspace
+**/.trash/
+
+# 临时文件与运行缓存
+.tmp-*
+*.tmp
+.agents/hook/tmp/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# 系统与编辑器杂项
+Thumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+*.swp
+*~

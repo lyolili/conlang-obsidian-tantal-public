@@ -1,0 +1,16 @@
+{
+  "cssTheme": "Obsidian Nord",
+  "theme": "obsidian",
+  "accentColor": "#a94242",
+  "nativeMenus": true,
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "snippetscustom-rainbow-colors",
+    "all-theme-heading-animation"
+  ],
+  "showRibbon": false,
+  "baseFontSize": 13,
+  "baseFontSizeAction": true,
+  "textFontFamily": "",
+  "interfaceFontFamily": ""
+}

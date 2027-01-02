@@ -1,0 +1,16 @@
+{
+  "cssTheme": "Border",
+  "theme": "obsidian",
+  "accentColor": "#d27474",
+  "nativeMenus": true,
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "snippetscustom-rainbow-colors",
+    "all-theme-heading-animation"
+  ],
+  "showRibbon": false,
+  "baseFontSize": 13,
+  "baseFontSizeAction": true,
+  "textFontFamily": "",
+  "interfaceFontFamily": ""
+}

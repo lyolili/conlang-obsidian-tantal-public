@@ -1,0 +1,9 @@
+#awkwords version 1.2
+V:a/i/u/e/w/o/a/i/u/e/w/o/η
+K:k
+T:t
+P:p
+r:(V)K(V)T(V)P(V)
+n:100
+nle
+filterdup

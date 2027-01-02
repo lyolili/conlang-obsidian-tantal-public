@@ -1,0 +1,292 @@
+{
+  "workspaces": {
+    "标准布局": {
+      "main": {
+        "id": "f4d1c29a301d9ca3",
+        "type": "split",
+        "children": [
+          {
+            "id": "7e457581ed79dc06",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "1f5fec010b8147a0",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "&查询/🐲核心词表.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "🐲核心词表"
+                }
+              },
+              {
+                "id": "221a035773578ba5",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "&查询/🌕已造词根.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "🌕已造词根"
+                }
+              },
+              {
+                "id": "1e4c9828ec60b570",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "&查询/统计/统计出现·概率☀️.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "统计出现·概率☀️"
+                }
+              },
+              {
+                "id": "4b17dd6a4476a674",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "&查询/统计/正节拍统计.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "正节拍统计"
+                }
+              }
+            ]
+          },
+          {
+            "id": "eb3c76ffa6988715",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "391b224ca93df959",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "&查询/🕳️挖坑.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "🕳️挖坑"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "94f4a4d8476b4740",
+        "type": "split",
+        "children": [
+          {
+            "id": "fa19357088d3acbd",
+            "type": "tabs",
+            "dimension": 68.65203761755485,
+            "children": [
+              {
+                "id": "557076760dbc94e7",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "文件列表"
+                }
+              },
+              {
+                "id": "4494ac70f1977564",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "书签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "89c34b90535669c7",
+            "type": "tabs",
+            "dimension": 31.34796238244514,
+            "children": [
+              {
+                "id": "e330d3074b8817cd",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "标签"
+                }
+              },
+              {
+                "id": "dd46301dfe2025fa",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "添加笔记属性"
+                }
+              },
+              {
+                "id": "9d39f12488adde48",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "日志/2026-04-03.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "2026-04-03 的大纲"
+                }
+              }
+            ],
+            "currentTab": 1
+          }
+        ],
+        "direction": "horizontal",
+        "width": 200
+      },
+      "right": {
+        "id": "9a38756644086aea",
+        "type": "split",
+        "children": [
+          {
+            "id": "5a759d9eedf2f741",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0ff3b734ae4c6c87",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              },
+              {
+                "id": "c8ad4de96ab2eda6",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": true,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "搜索"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "d00c87e9fc092424",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "1ef16d9cdd76290a",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "&查询/🕳️挖坑.md",
+                    "collapseAll": true,
+                    "extraContext": true,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "🕳️挖坑 的反向链接列表"
+                }
+              },
+              {
+                "id": "683f29251514f6a5",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "&查询/🕳️挖坑.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "🕳️挖坑 的出链列表"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 200
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:打开快速切换": false,
+          "graph:查看关系图谱": false,
+          "canvas:新建白板": false,
+          "daily-notes:打开/创建今天的日记": false,
+          "templates:插入模板": false,
+          "command-palette:打开命令面板": false,
+          "markdown-importer:打开 Markdown 格式转换器": false,
+          "random-note:开始漫游笔记": false,
+          "workspaces:管理工作区布局": false,
+          "bases:新建数据库": false,
+          "quickadd:QuickAdd": false,
+          "obsidian-git:Open Git source control": false,
+          "nutstore-sync:Start sync": false,
+          "nutstore-sync:Stop sync": false
+        }
+      },
+      "active": "391b224ca93df959",
+      "mtime": "2026-04-11T23:20:23+08:00"
+    }
+  },
+  "active": "标准布局"
+}

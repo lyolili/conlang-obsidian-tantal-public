@@ -1,0 +1,243 @@
+﻿{
+    "generated_at":  "2026-09-04T14:17:57+08:00",
+    "scope":  "AI agent products and related helpers detected for D:\\User\\Documents\\Conlang-obsidian",
+    "agent_count":  12,
+    "helper_count":  1,
+    "detected_clis":  [
+                          {
+                              "id":  "claude",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "claude"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "claude.exe",
+                                                            "source":  "C:\\Users\\Administrator\\.local\\bin\\claude.exe",
+                                                            "command_type":  "Application"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\.claude",
+                                                   "C:\\Users\\Administrator\\AppData\\Local\\claude-cli-nodejs"
+                                               ],
+                              "notes":  "Claude Code / Claude CLI"
+                          },
+                          {
+                              "id":  "codex",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "codex"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "codex.exe",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Local\\OpenAI\\Codex\\bin\\codex.exe",
+                                                            "command_type":  "Application"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\.codex",
+                                                   "C:\\Users\\Administrator\\AppData\\Local\\OpenAI\\Codex\\bin"
+                                               ],
+                              "notes":  "OpenAI Codex CLI / desktop runtime"
+                          },
+                          {
+                              "id":  "ccr",
+                              "kind":  "helper",
+                              "commands":  [
+                                               "ccr"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "ccr.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\ccr.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\.claude-code-router"
+                                               ],
+                              "notes":  "Claude Code Router"
+                          },
+                          {
+                              "id":  "deepcode",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "deepcode"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "deepcode.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\deepcode.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+
+                                               ],
+                              "notes":  "@vegamo/deepcode-cli"
+                          },
+                          {
+                              "id":  "dsh",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "dsh"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "dsh.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\dsh.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\.dsh"
+                                               ],
+                              "notes":  "DeepSeek Harness; headless, TUI, and web profiles"
+                          },
+                          {
+                              "id":  "hermes",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "hermes",
+                                               "hermes-web-ui"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "hermes.exe",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\hermes.exe",
+                                                            "command_type":  "Application"
+                                                        },
+                                                        {
+                                                            "name":  "hermes-web-ui.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\hermes-web-ui.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\AppData\\Local\\hermes"
+                                               ],
+                              "notes":  "Hermes Agent plus its web UI"
+                          },
+                          {
+                              "id":  "kimi",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "kimi"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "kimi.exe",
+                                                            "source":  "C:\\Users\\Administrator\\.kimi-code\\bin\\kimi.exe",
+                                                            "command_type":  "Application"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\.kimi-code"
+                                               ],
+                              "notes":  "Kimi Code CLI"
+                          },
+                          {
+                              "id":  "opencode",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "opencode"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "opencode.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\opencode.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Users\\Administrator\\AppData\\Local\\opencode-config",
+                                                   "C:\\Users\\Administrator\\AppData\\Roaming\\ai.opencode.desktop"
+                                               ],
+                              "notes":  "OpenCode CLI / desktop"
+                          },
+                          {
+                              "id":  "pi",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "pi"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "pi.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\pi.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+
+                                               ],
+                              "notes":  "@earendil-works/pi-coding-agent"
+                          },
+                          {
+                              "id":  "reasonix",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "reasonix"
+                                           ],
+                              "resolved_commands":  [
+                                                        {
+                                                            "name":  "reasonix.ps1",
+                                                            "source":  "C:\\Users\\Administrator\\AppData\\Roaming\\npm\\reasonix.ps1",
+                                                            "command_type":  "ExternalScript"
+                                                        }
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Program Files (x86)\\Reasonix",
+                                                   "C:\\Users\\Administrator\\AppData\\Local\\dev.reasonix.desktop"
+                                               ],
+                              "notes":  "Reasonix CLI / desktop runtime"
+                          },
+                          {
+                              "id":  "cursor",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "cursor"
+                                           ],
+                              "resolved_commands":  [
+
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Program Files (x86)\\cursor",
+                                                   "C:\\Users\\Administrator\\AppData\\Roaming\\Cursor"
+                                               ],
+                              "notes":  "Cursor agent editor"
+                          },
+                          {
+                              "id":  "trae",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "Trae"
+                                           ],
+                              "resolved_commands":  [
+
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Program Files (x86)\\Trae",
+                                                   "C:\\Users\\Administrator\\AppData\\Roaming\\Trae"
+                                               ],
+                              "notes":  "Trae agent editor"
+                          },
+                          {
+                              "id":  "trae-cn",
+                              "kind":  "agent",
+                              "commands":  [
+                                               "Trae CN"
+                                           ],
+                              "resolved_commands":  [
+
+                                                    ],
+                              "config_roots":  [
+                                                   "C:\\Program Files (x86)\\Trae CN",
+                                                   "C:\\Users\\Administrator\\AppData\\Roaming\\Trae CN"
+                                               ],
+                              "notes":  "Trae CN agent editor"
+                          }
+                      ]
+}

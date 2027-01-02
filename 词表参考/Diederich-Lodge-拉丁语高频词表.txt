@@ -1,0 +1,1598 @@
+Diederich's Basic Vocabulary
+The 'Lodge'-Edition
+
+Last change: July 21, 2020
+Compiled by Carolus Raeticus
+
+What the columns mean:
+
+  - "Struct": in the original paper by Mr. Diederich, he uses indentation to group some words together. This indentation is emulated by "xx" instead of the normal "x"
+  - "d.": in the orginal paper by Mr. Diederich, he uses a prefixed "d." to indicate words which ought to be distinguished.
+  - "Sect.": numbered 1-8, corresponds to the eight sections in Roman numerals in the original paper (see below for the exact list)
+  - "Sub-Sect.": corresponds to the sub-sections in the original paper
+  - "Latin": complete Latin entry taken from a recent edition of a German Latin dictionary. The "^"-sign corresponds to the usual macrons, also taken from this dictionary.
+  - "English (Lodge)": English meaning (replacing Diederich's "core meanings") taken from Gonzalez Lodge's "Vocabulary of High School Latin" (1922) where available, otherwise from "A Latin-English Dictionary for the use of junior students" by John T. White (1904).
+
+
+I. Nouns and Related Words
+  - 1. Gods
+  - 2. Time
+  - 3. Sky
+  - 4. Fire
+  - 5. Water
+  - 6. Earth
+  - 7. Plants
+  - 8. Food
+  - 9. Animals
+  - 10. People
+  - 11. Body
+  - 12. Mind
+  - 13. Feelings
+  - 14. Talk
+  - 15. Writing
+  - 16. Work and Play
+  - 17. City and Buildings
+  - 18. Military
+  - 19. Government
+  - 20. Social Approval
+  - 21. Evil
+  - 22. Death
+  - 23. Abstractions and Unclassified
+
+II. Pronouns
+
+III. Verbs and Related Words
+  - 1. Verbs Which Express or Affect the Location of the Subject
+  - 2. Verbs Which Affect the  Location of the Object
+  - 3. Verbs Which Express or Affect the State of the Subject
+  - 4. Verbs Which Affect the State of the Object
+  - 5. Constructive Activities
+  - 6. Destructive Activities
+  - 7. Verbs Affecting Other Verbs
+  - 8. Vocal Activities
+  - 9. Mental and Sensory Operations
+  - 10. Favor
+  - 11. Disfavor
+
+IV. Adjectives and Related Words
+  - 1. Size
+  - 2. Number
+  - 3. Texture – Density
+  - 4. Appearance
+  - 5. Position
+  - 6. Time
+  - 7. Favorable
+  - 8. Unfavorable
+  - 9. Unclassified
+
+V. Adverbs
+  - 1. Time
+  - 2. Place
+  - 3. Cause – Manner
+  - 4. Adversative
+
+VI. Interjections
+
+VII. Conjunctions
+
+VIII. Prepositions and Prefixes
+
+Struct	d.	Sect.	Sub-Sect.	Latin	English (Lodge)
+x		1	1	deus, -î, m.	god
+xx		1	1	dea, -ae, f.	goddess
+xx		1	1	dîvînus, -a, -um	divine, godlike, inspired
+xx		1	1	dîvus, -a, -um	"divine, godlike; (noun) god, goddess"
+xx	d.	1	1	dîves, -itis	rich
+x		1	1	nympha, -ae, f.	nymph
+x		1	1	religiô, -ônis, f.	"conscientiousness, sense of right; scruples; (in various fig. senses) obligation, superstition"
+x		1	1	templum, -î, n.	"place marked off for augury; holy ground; shrine, temple"
+x		1	1	âra, -ae, f.	altar
+x		1	1	vâtês, -is, mf.	prophet, soothsayer, seer, bard
+x		1	1	vôtum, -î, n.	"solemn promise (made to some deity), vow; a thing solemnly promised, that which is vowed/devoted, a votive offering; wish, desire, longing"
+xx		1	1	dêvoveô, -êre, -vôvî, -vôtum	to set apart by vows, devote
+x		1	1	nûmen, -inis, n.	"divine help, glory; deity"
+x		1	1	fâtum, -î, n.	fate (lit. that which is spoken)
+xx		1	1	fortûna, -ae, f.	fortune
+xx		1	1	sors, sortis, f.	"lot; fate, destiny, oracle, success"
+x		1	2	tempus, -oris, n.	"I. limited duration of time; time in all senses, including opportunity, occasion; II. temple (part of forehead)"
+x		1	2	aetâs, -âtis, f.	age, time of life
+xx		1	2	aevum, -î, n.	lifetime, age, old age (properly eternity)
+xx		1	2	saeculum, -î, n.	"a generation; age, esp. century; time in general"
+x		1	2	aestâs, -âtis, f.	summer (divided into inita/prima/nova, media, and exacta)
+xx	d.	1	2	aestus, -ûs, m.	"(of fire) heat; (of water) tide; (fig) heat of fever or passion; (lit.) a boiling or waving motion"
+x		1	2	vêr, vêris, n.	spring
+xx		1	2	vernus, -a, -um	of or belonging to spring, spring-
+x		1	2	hiem(p)s, hiemis, f.	"winter (divided into ""inita/media/extrema"")"
+x		1	2	annus, -î, m.	year
+x		1	2	mênsis, -is, m.	month
+xx	d.	1	2	mênsa, -ae, f.	table
+x		1	2	diês, -êî, m.	day
+x		1	2	nox, noctis, f.	night
+xx		1	2	nocturnus, -a, -um	occurring at night, nightly
+xx		1	2	tenebrae, -ârum, f. (pl.)	darkness
+xx		1	2	umbra, -ae, f.	shade, shadow (in all its lit. and fig. senses)
+xx		1	2	somnus, -î, m.	"sleep, slumber; (pl. also) dreams"
+xx		1	2	somnium, -î, n.	dream
+x		1	2	hôra, -ae, f.	hour
+x		1	2	mora, -ae, f.	"delay; hindrance"
+xx		1	2	moror, -âri, -âtus sum	to delay
+x		1	3	mundus, -î, m.	"universe, the world; the earth (the inhabitants of the earth, mankind)"
+xx	d.	1	3	mundus, -a, -um	"fine, elegant; clean"
+xx		1	3	orbis, -is, m.	"circle, round, orbit; (""~ terrarum"") world"
+xx		1	3	caelum, -î, n.	"sky; heavens"
+x		1	3	caelestis, -e	"from heaven; (as subst.) the gods"
+xx		1	3	caeruleus, -a, -um	dark blue, dark green, dark
+xx		1	3	polus, -î, m.	"pole (i.e. extremity of either axis); sky, heavens"
+x		1	3	sîdus, -eris, n.	"star; constellation; (pl. also) weather"
+xx		1	3	stêlla, -ae, f.	star
+xx		1	3	astrum, -î, n.	"star; constellation"
+x		1	3	sôl, sôlis m.	sun
+x		1	3	âêr, âeris, m.	air
+xx	d.	1	3	aes, aeris, n.	"copper, bronze; anything made of of bronze (as prow, cymbal, trumpet, tablet)"
+x		1	3	aethêr, -eris, m.	pure upper air, ether, heaven, sky
+x		1	3	aura, -ae, f.	air, breeze, gale
+xx	d.	1	3	auris, -is, f.	ear
+xx	d.	1	3	aurum, -î, n.	"gold; gold plate, money"
+x		1	3	ventus, -î, m.	wind
+x		1	3	nûbês, -is, f.	"cloud (esp. storm cloud); (fig.) crowd, throng"
+x		1	3	tempestâs, -âtis, f.	"period of time, weather, season; esp. bad weather, storm; (fig.) calamity"
+xx		1	3	imber, -bris, m. (gen. pl. -ium)	rain-storm, shower
+x		1	3	nix, nivis, f. (gen. pl. -ium)	snow
+xx		1	3	niveus, -a, -um	snow-like, snow-white
+x		1	4	ignis, -is, m.	fire
+x		1	4	incendium, -î, n.	"conflagration; (esp. common in fig. sense) glow, heat, ruin"
+xx		1	4	accendô, -ere, -cendî, -cênsum	(lit.) to kindle from above (usually of stimulation of the emotions by rumor, gloria, furor)
+x		1	4	flamma, -ae, f.	flame, fire (in various fig. senses)
+x		1	4	cinis, -eris, m.	ashes, embers
+x		1	4	fax, facis, f.	torch (both lit. and fig.)
+x		1	4	focus, -î, m.	"fire-place, hearth; home"
+x		1	5	aqua, -ae, f.	water
+xx		1	5	aequor, -oris, n.	"sea; (occasionally) plain; (lit. a level surface)"
+x		1	5	mare, -is, n.	"sea (in its broad sense as opposed to ""terra"" and ""aer"")"
+xx		1	5	pontus, -î, m.	the open sea, deep
+xx	d.	1	5	pôns, pontis, m.	bridge
+xx		1	5	pelagus, -î, n.	sea (esp. the open sea)
+x		1	5	ôra, -ae, f.	coast
+xx		1	5	rîpa, -ae, f.	bank (of a river)
+xx		1	5	lîtus, -oris, n.	beach, shore
+x		1	5	aestus, -ûs, m.	"(of fire) heat; (of water) tide; (fig) heat of fever or passion; (lit.) a boiling or waving motion"
+xx	d.	1	5	aestâs, -âtis, f.	"summer (divided into ""inita/prima/nova"", ""media"", ""exacta"")"
+xx		1	5	unda, -ae, f.	"wave, billow; sea"
+x		1	5	sinus, -ûs, m.	"fold (in various lit. and fig. senses); bosom (of a robe); gulf, bay (of water)"
+x		1	5	fretum, -î, n.	strait (of water)
+x		1	5	gurges, -itis, m.	"gulf, whirlpool; sea"
+x		1	5	rîvus, -î, m.	brook, rivulet
+xx		1	5	amnis, -is, m.	river, torrent (a poetic word rare except in nom. and acc. cases)
+x		1	5	lacus, -ûs, -m. (dat./abl. pl. -ubus)	lake
+x		1	5	fôns, fontis, m.	spring, fountain
+x		1	5	pôns, pontis, m.	bridge
+xx	d.	1	5	pontus, -î, m.	the open sea, deep
+x		1	5	nâvis, -is, f.	ship
+xx		1	5	ratis, -is, f.	"raft; (loosely) ship, vessel"
+xx		1	5	classis, -is, f.	"(properly) class, division (of people, army); fleet"
+xx		1	5	vêlum, -î, n.	"a cloth, covering; esp. sail"
+x		1	6	terra, -ae, .f	land (as opp. to water, air)
+xx		1	6	tellûs, -ûris, f.	"Earth (the poetical word for ""terra"")"
+xx		1	6	humus, -î, f.	ground
+x		1	6	rûs, rûris, n.	"country; (pl.) lands, fields"
+xx		1	6	rûsticus, -a, -um	of the country, rural
+x		1	6	ager, agrî, m.	cultivated land, field, country
+xx		1	6	agricola, -ae, m.	cultivator of the field, farmer
+xx		1	6	arvum, -î, n.	"plowed land, field; (pl.) fields"
+xx		1	6	campus, -î, m.	plain, field
+x		1	6	prâtum, -î, n.	meadow
+x		1	6	môns, montis, m.	mountain
+x		1	6	rûpês, -is, f.	crag, rock, cliff
+x		1	6	collis, -is, m.	hill
+x		1	6	vallês, -is, f.	valley
+xx		1	6	saltus, -ûs, m.	woodland, glade, defile, etc.
+xx		1	6	antrum, -î, n.	cave, cavern, grot
+x		1	6	saxum, -î, n.	"rock; (often) cliff, crag"
+xx		1	6	lapis, -idis, m.	stone
+xx		1	6	marmor, -oris, n.	marble
+x		1	6	aes, aeris, n.	"copper, bronze; anything made of bronze as prow, cymbals, trumpet, tablet, etc."
+xx	d.	1	6	âêr, âeris, m.	"air; (rarely) mist"
+x		1	6	aurum, -î, n.	"gold; gold plate, money"
+xx	d.	1	6	aura, -ae, f.	air, breeze, gale
+xx	d.	1	6	auris, -is, f.	ear
+xx		1	6	aureus, -a, -um	"of gold, golden; (fig.) splendid"
+xx		1	6	ferrum, -î, n.	"iron; any weapon or implement of iron"
+x		1	7	silva, -ae, f.	forest, grove
+xx		1	7	nemus, -oris, n.	"open wood, glade, grove, forest; (lit.) grazing ground"
+xx		1	7	lûcus, -î, m.	"sacred grove; grove"
+xx	d.	1	7	lûctus, -ûs, m.	grief, mourning (esp. as shown by outward signs)
+x		1	7	arbor, -oris, f.	tree
+x		1	7	frôns, frondis, f.	"leaf; leafage, foliage"
+xx	d.	1	7	frôns, frontis, f.	"forehead, brow; front (of locality)"
+xx		1	7	folium, -î, n.	leaf
+x		1	7	râmus, -î, m.	branch, bough (of a tree)
+x		1	7	rôbur, -oris, n.	"oak, oak tree; timber in general; (fig.) strength"
+x		1	7	palma, -ae, f.	"palm (of hand); anything resembling hands, esp. blade of oar, palm-tree, palm-branch, wreath of palm; victory"
+x		1	7	grâmen, -inis, n.	"grass; meadow"
+xx		1	7	herba, -ae, f.	"herb; grass, turf, plan; (also) meadow"
+x		1	7	hortus, -î, m.	"garden (in the widest sense of the term); pleasure-garden, fruit-garden, kitchen-garden, vineyard"
+x		1	7	sêmen, -inis, n.	seed (both lit. and fig.)
+x		1	7	seges, -etis, f.	"field of grain; grain, crop, etc."
+x		1	7	messis, -is, f.	"a mowing, reaping, or ingathering of the corn, etc.; harvest; the harvested crops; harvest-time"
+xx	d.	1	7	mênsis, -is, m.	month
+xx	d.	1	7	mênsa, -ae, f.	table
+x		1	7	flôs, -ôris, m.	"flower; (fig.) bloom (in var. senses)"
+xx		1	7	flôreô, -êre, -uî, --	"to bloom (rare except in partic. ""florens"")"
+xx		1	7	sertum, -î, n.	wreath of flowers, garland
+x		1	7	rosa, -ae, f.	rose
+x		1	7	laurus, -î (or -ûs), f.	"bay-tree, laurel; wreath of laurel"
+x		1	7	lîlium, -î, n.	lily
+x		1	8	cibus, -î, m.	food
+x		1	8	epulae, -ârum, f. (pl.)	banquet, feast
+x		1	8	famês, -is, f.	hunger, famine
+xx	d.	1	8	fâma, -ae, f.	"report, rumor; fame, glory"
+x		1	8	mênsa, -ae, f.	table
+xx	d.	1	8	mênsis, -is, m.	month
+xx	d.	1	8	messis, -is, f.	"a mowing, reaping, or ingathering of the corn, etc.; harvest; the harvested crops; harvest-time"
+x		1	8	pôculum, -î, n.	drinking cup
+x		1	8	vînum, -î, n.	"wine; (lit.) vine"
+x		1	8	pômum, -î, n.	fruit (of any kind)
+x		1	8	mel, mellis, n.	honey
+x		1	9	animal, -âlis, n.	animal, living being
+x		1	9	grex, gregis, m.	herd (in lit. and fig. senses)
+xx		1	9	êgregius, -a, -um	"distinguished, uncommon; (lit.) out of the herd"
+xx		1	9	pecus, -oris, n.	cattle (general expression for the larger variety of domestic animals)
+xx		1	9	pecus, -udis, f.	"cattle (mainly of the smaller variety); sheep"
+xx		1	9	pecûnia, -ae, f.	money
+x		1	9	equus, -î, m.	horse
+xx		1	9	eques, -itis, m.	"horseman; Roman knight"
+x		1	9	"bôs, bovis, mf. (gen. pl. boum; dat/abl. pl. bôbus/bûbus)"	ox
+x		1	9	taurus, -î, m.	bull
+x		1	9	iuvencus, -î, m.	bullock, heifer
+x		1	9	ovis, -is, f.	sheep
+x		1	9	cornû, -ûs, n.	"horn; anything shaped like a horn"
+x		1	9	canis, -is, mf. (abl. sg. -e, gen. pl. canum)	dog
+x		1	9	lupus, -î, m.	wolf
+x		1	9	leô, -ônis, m.	lion
+x		1	9	avis, -is, f.	bird
+xx		1	9	âles, -itis, m.	"bird; (as adj.) winged, swift"
+xx		1	9	penna, -ae, f.	"feather; wing"
+x		1	9	serpêns, -entis, mf.	"snake, serpent; (lit.) a creeping thing"
+xx		1	9	anguis, -is, mf.	serpent, snake
+x		1	9	piscis, -is, m.	fish
+x		1	10	populus, -î, m.	"people; nation; (freely) multitude"
+xx		1	10	plêbs, -is, f.	"common people, commons; masses"
+xx		1	10	vulgus, -î, n.	the common people
+xx		1	10	vulgô, -âre, -âvî, -âtum	"(general) to spread among the multitude; to make general, common, or universal; to put forth to the world; make known to all by words; publish"
+xx		1	10	turba, -ae, f.	"confusion, uproar, tumult; crowd, throng; (lit.) noise"
+xx		1	10	turbô, -âre, -âvî, -âtum	to stir up, confuse, disturb (in var. senses)
+x		1	10	gêns, gentis, f.	"family; clan, tribe, nation, etc."
+xx		1	10	genus, -eris, n.	"birth, origin, lineage; offspring; tribe, people, etc.; sort, kind, etc."
+xx		1	10	gignô, -ere, genuî, genitum	"to beget; bear, bring forth"
+x		1	10	homô, -inis, m.	"human being, man, person (opp. to ""deus"", ""fera"", ""pecus"")"
+xx		1	10	hûmânus, -a, -um	"pertaining to man, human; cultured, refined"
+x		1	10	vir, virî, m.	"man (opp. to woman); husband, hero"
+xx		1	10	virtûs, -ûtis, f.	"manliness, valor; (pl.) virtues"
+xx	d.	1	10	"vîs (sg. only acc. vim, abl. vî; pl. vîrês, -ium), f."	force, strength, energy
+x		1	10	mulier, -eris, f.	woman (esp. married woman)
+xx		1	10	fêmina, -ae, f.	"female; woman"
+x		1	10	puer, puerî, m.	"boy; (somtimes) slave; (pl.) children"
+xx		1	10	puella, -ae, f.	"little girl; maiden"
+x		1	10	adulêscêns, -entis, mf.	"a youth, young man; young woman, maiden (properly from the 15th or 17th until past the 30th year, but often till the 40th year, or even upwards)"
+x		1	10	virgô, -inis, f.	maiden, virgin, girl
+x		1	10	senex, -is, mf.	"an aged person, an old man, old woman; (comparative) an elder, elderly person; note: usually considered applicable from the close of the 40th year of a person's life; to some the positive denoted a person turned of 60 years of age, while the comparative denoted one between 45 and 60 years of age"
+xx		1	10	senectûs, -ûtis, f.	old age
+xx		1	10	senâtus, -ûs, m.	council of elders, senate
+x		1	10	familia, -ae, f.	"house-servants; household, family"
+x		1	10	parêns, -entis, mf.	parent (used for either father or mother)
+xx		1	10	pariô, -ere, peperî, partum (paritûrus)	"to bring forth, give birth to, bear; accomplish, effect"
+xx	d.	1	10	parô, -âre, -âvî, -âtum	"to prepare, get ready; acquire"
+xx	d.	1	10	pâreô, -êre, -uî, -itûrus (with dat.)	to obey
+x		1	10	pater, -tris, m.	"father; (freely) ancestor; (fig.) elders, chiefs"
+xx		1	10	patria, -ae, f.	fatherland, country
+x		1	10	mâter, -tris, f.	mother
+x		1	10	frâter, -tris, m.	brother
+x		1	10	soror, -ôris, f.	sister
+x		1	10	prôlês, -is, f.	"offspring, lineage, descendants; (lit.) off-shoot"
+x		1	10	fîlius, -î, m.	son
+xx		1	10	fîlia, -ae, f. (dat./abl. pl. fîliâbus)	daughter
+x		1	10	gener, -erî, m.	son-in-law
+x		1	10	nepôs, -ôtis, m.	"grandson; descendant in general; (pl.) descendants, posterity; (in a bad sense) a degenerate, spendthrift"
+x		1	10	dominus, -î, m.	householder, master, lord
+xx		1	10	domina, -ae, f.	householder, mistress, lady
+x		1	10	prînceps, -ipis, m.	"(lit.) the first person in order, on a list etc.; one who originates, or first delivers, or declares, an opinion, etc.; (fig.) the first, chief, most eminent, most distinguished, etc."
+xx		1	10	prîncipium, -î, n.	beginning
+x		1	10	socius, -î, m.	ally, confederate
+xx		1	10	comes, -itis, mf.	"companion, comrade; attendant, follower"
+x		1	10	vîcînus, -î, m.	neighbour
+xx		1	10	hospes, -itis, m.	"guest, guest-friend; stranger; host"
+x		1	10	hêrês, -êdis, mf.	heir
+x		1	10	minister, -trî, m.	"attendant, servant; tool, agent; (lit.) lesser one"
+xx		1	10	famulus, -î, m.	house-slave, servant, attendant
+x		1	10	barbarus, -î, m.	foreigner, stranger (of all but Greeks and Romans)
+x		1	10	pauper, -eris, m.	a poor person
+x		1	11	corpus, -oris, n.	body
+x		1	11	caput, -itis, n.	head (both in lit. and many fig. senses)
+x		1	11	coma, -ae, f.	hair, tresses
+xx		1	11	capillus, -î, m.	head of hair, hair
+xx		1	11	crînis, -is, m.	"hair (esp. of the head and in pl.); (fig.) tail of a comet"
+x		1	11	faciês, -êî, f.	form, figure, appearance, face
+xx		1	11	vultus, -ûs, m.	"look, expression, mien; face"
+x		1	11	frôns, frontis, f.	"forehead, brow; front (of locality)"
+xx	d.	1	11	frôns, frondis, f.	"leaf; leafage, foliage"
+x		1	11	oculus, -î, m.	eye
+x		1	11	ôs, ôris, n.	"mouth; face; (pl. sometimes) speech"
+xx	d.	1	11	os, ossis, n.	"bone; body"
+xx		1	11	ôsculum, -î, n.	"kiss; (lit.) little mouth"
+x		1	11	dêns, dentis, m.	tooth
+x		1	11	lingua, -ae, f.	"tongue; language"
+x		1	11	gena, -ae, f.	cheek, eye
+x		1	11	cervîx, -îcis, f.	"neck (esp. nape of the neck); head, shoulders"
+xx		1	11	collum, -î, n.	neck (in general)
+x		1	11	pectus, -oris, n.	"breast, bosom, chest, etc.; (fig.) soul, courage, wisdom, etc."
+x		1	11	cor, cordis, n.	heart
+x		1	11	sanguis, -inis, m.	blood
+x		1	11	tergum, -î, n.	back, rear
+x		1	11	bracchium, -î, n.	"fore-arm, arm; (fig.) yard-arm, branch"
+x		1	11	gremium, -î, n.	lap, bosom
+x		1	11	manus, -ûs, f.	"hand; (in many fig. usages as) band, force, etc."
+xx		1	11	dexter, -t(e)ra, -t(e)rum	"right (opp. to ""sinister"", ""laevus)"
+xx		1	11	sinister, -tra, -trum	"left (opp. to ""dexter"")"
+xx		1	11	laevus, -a, -um	"left, left-hand; (fig.) awkward, foolish, etc."
+xx		1	11	palma, -ae, f.	"palm (of hand); anything resembling hands, esp. blade of oar, palm-tree, palm-branch, wreath of palm; victory"
+xx		1	11	digitus, -î, m.	finger
+x		1	11	pês, pedis, m.	foot
+xx		1	11	impediô, -îre, -îvî, -îtum	"hinder, encumber (in var. senses); (lit.) put the foot in"
+xx		1	11	expediô, -îre, -îvî, -îtum	"extricate; (lit.) make the foot free"
+xx		1	11	pedes, -itis, m.	foot-soldier, infantryman
+xx		1	11	passus, -ûs, m.	"double pace (about 5 feet); (lit.) spreading"
+xx		1	11	vestîgium, -î, n.	footstep, footprint, track, trace
+x		1	11	membrum, -î, n.	"limb, member (of an animal body); body"
+xx		1	11	fôrma, -ae, f.	"shape; structure, beauty, etc."
+xx		1	11	fôrmôsus, -a, -um	finely formed, beautiful, handsome
+xx		1	11	figûra, -ae, f.	form, shape
+xx		1	11	speciês, -êî, f.	aspect, appearance
+xx		1	11	imâgô, -inis, f.	image, form, figure, etc.
+xx		1	11	habitus, -ûs, m.	condition, attire
+xx		1	11	vestis, -is, f.	"garment, robe; clothing, drapery"
+x		1	12	animus, -î, m.	"spirit, feeling, mind (the emotional part) (opp. to ""mens"", the rational part); (fig.) courage, high spirits"
+xx		1	12	anima, -ae, f.	"aire, breeze, breath, spirit; life, soul (esp. in plural)"
+xx		1	12	mêns, mentis, f.	mind (the rational faculty)
+xx		1	12	ratiô, -ônis, f.	"(lit.) a thinking, reckoning; (in many senses) method, way; account; system or plan; consideration or reason, etc."
+xx		1	12	ingenium, -î, n.	"disposition, temperament; ability, genius; (lit.) inborn quality"
+x		1	12	memoria, -ae, f.	"recollection, memory; tradition, record"
+xx		1	12	memor, -is	mindful of, remembering
+xx		1	12	memorô, -âre, -âvî, -âtum	to recall, recount, relate
+xx		1	12	meminî, -isse	to remember, recollect
+xx		1	12	oblîvîscor, -î, oblîtus sum	to forget
+x		1	12	sponte (abl., gen. spontis very rare), f.	of one's own will, voluntarily
+x		1	13	îra, -ae, f.	anger, wrath
+xx		1	13	îrâscor, -î, --	to get angry
+xx		1	13	furor, -ôris, m.	"rage; (person.) fury"
+xx		1	13	odium, -î, n.	"hatred; (also) unpopularity"
+x		1	13	fidês, -eî, f.	"trust, faith; pledge, reliability, protection, etc."
+xx		1	13	fidêlis, -e	faithful
+xx		1	13	fîdus, -a, -um	trustworthy, faithful
+xx		1	13	cônfîdô, -ere, -fîsus sum	to trust firmly
+x		1	13	spês, -eî, f.	hope
+xx		1	13	spêrô, -âre, -âvî, -âtum	to hope
+xx		1	13	dêspêrô, -âre, -âvî, -âtum	to give up hope, despair
+x		1	13	clêmentia, -ae, f.	gentleness, mildness
+x		1	13	dêliciae, -ârum, f. (pl.)	"delight, pleasure, luxury; (of living beings) a beloved object, darling, favourite, delight"
+x		1	14	sermô, -ônis, m.	"conversation, talk, discourse; language; (lit.) joining of words"
+x		1	14	clâmor, -ôris, m.	outcry, shout
+xx		1	14	clâmô, -âre, -âvî, -âtum	to call, cry out, shout
+x		1	14	tumultus, -ûs, m.	commotion, uprising
+xx	d.	1	14	tumulus, -î, m.	"(of land) hillock, mound; (lit.) little swelling"
+x		1	14	murmur, -uris, n.	murmuring, murmur
+x		1	14	rûmor, -ôris, m.	"(lit.) vage sound, murmur; report, rumor"
+x		1	14	iocus, -î, m.	"jest, joke, sport or sportiveness in words; (fig.) a cause for jesting, a subject for mirth"
+x		1	15	verbum, -î, n.	word
+x		1	15	littera, -ae, f.	letter (of the alphabet)
+xx		1	15	litterae, -ârum, f. (pl.)	"letters, literature; (also) epistle, letter"
+x		1	15	epistula, -ae, f.	letter, despatch
+x		1	15	versus, -ûs, m.	"(fig.) rank, tier; (esp.) verse; (lit.) a turning"
+x		1	15	fâbula, -ae, f.	"a fictitious narrative, tale, story; dramatic poem, drama play; fable"
+x		1	15	historia, -ae, f.	"a narrative of past event, history; narrative, account, tale, story"
+x		1	15	c(h)arta, -ae, f.	"leaf of the Egyptian papyrus; paper; (fig.) that which is written upon paper, i.e. a writing, letter, poem etc.; a thin leaf, plate, lamina, tablet"
+x		1	15	titulus, -î, m.	"(lit.) inscription, label, title; notice, bill, placard (e.g. that something is to be sold/let; inscription on a tomb; (fig.) honourable appellation, title; pretence, pretext"
+x		1	15	lyra, -ae, f.	"a lute, lyre; (fig.) lyric poetry, song; the constellation Lyra"
+x		1	15	chorus, -î, m.	"dance, choral dance; band, troop"
+x		1	15	poêta, -ae, m.	poet
+x		1	15	auctor, -ôris, mf.	"originator, producer, founder, etc.; (lit.) increaser"
+x		1	15	ars, artis, f.	skill, art (in all meanings, good and bad)
+x		1	16	labor, -ôris, m.	toil, exertion (in both lit. and fig. senses)
+xx	d.	1	16	lâbor, lâbî, lâpsus sum	to glide, slip, slide
+xx		1	16	labôrô, -âre, -âvî, -âtum	"to toil, work, work out; (fig.) be in trouble"
+xx		1	16	opus, -eris, n.	work (in many senses)
+x		1	16	negôtium, -î, n.	"business, employment, etc.; (lit.) lack of leisure"
+xx		1	16	merx, -cis, f.	merchandise, goods
+xx		1	16	pretium, -î, n.	price
+xx		1	16	ops, opis, f.	"assistance, aid; (pl.) means, resources"
+x		1	16	ôtium, -î, n.	leisure
+xx		1	16	quiês, -êtis, f.	rest, quiet, esp. sleep, slumber, even death
+xx		1	16	quiêscô, -ere, -êvî, -êtum	"to go to rest; keep quiet, esp. sleep"
+x		1	17	urbs, urbis, f.	city
+x		1	17	via, -ae, f.	way, route, street
+xx		1	17	obvius, -a, -um	"open to; (with verbs ""ire"" etc.) meet; (lit.) in the way of"
+xx		1	17	iter, itineris, n.	"journey, route, line of march; (lit.) a going"
+x		1	17	mûrus, -î, m.	wall
+x		1	17	turris, -is, f. (acc. sg. -im, abl. sg. -i)	tower
+x		1	17	domus, -ûs, f.	home, house
+xx		1	17	vîlla, -ae, f.	country-seat
+x		1	17	lîmen, -inis, n.	"threshold, (rarely) lintel; door, house; (occasionally) barrier at a race"
+x		1	17	iânua, -ae, f.	outer door, gate
+x		1	17	aula, -ae, f.	"fore court, hall; palace"
+x		1	17	columna, -ae, f.	column
+x		1	17	thalamus, -î, m.	bed-chamber, couch, (esp.) bridal bed
+xx		1	17	torus, -î, m.	"bed, couch; royal seat or throne, etc."
+x		1	18	mîles, -itis, m.	"soldier; (sometimes collective) soldiery, soldiers"
+xx		1	18	mîlitâris, -e	pertaining to a soldier, military
+xx		1	18	mîlitia, -ae, f.	"military service, esp. in phrase ""domi militiaeque"""
+x		1	18	cohors, -tis, f.	"cohort; (fig.) band, troop"
+x		1	18	legiô, -ônis, f.	"legion; (lit. a choosing)"
+xx		1	18	lêgâtus, -î, m.	"lieutenant (i.e. regularly the second in command); envoy"
+x		1	18	arma, -ôrum, n. (pl.)	"arms (defensive armor); implements of war; implements in general, tackle"
+xx		1	18	armô, -âre, -âvî, -âtum	to arm, equip
+xx		1	18	têlum, -î, n.	"missile, weapon; spear, bolt, javelin, etc."
+x		1	18	gladius, -î, m.	sword (the prose word)
+xx		1	18	ênsis, -is, m.	"sword, steel, glaive, brand, falchion; poetic word for ""gladius"""
+x		1	18	arcus, -ûs, m.	"bow; arch"
+xx		1	18	sagitta, -ae, f.	arrow
+x		1	18	arx, arcis, f.	"citadel, castle; summit"
+x		1	18	moenia, -ium, n. (pl.)	walls, fortifications
+x		1	18	castra, -ôrum, n. (pl.)	camp
+xx		1	18	castellum, -î, m.	"fort, redoubt; (lit.) little camp"
+x		1	18	bellum, -î, n.	"war; (lit.) contest between two"
+xx		1	18	proelium, -î, n.	fight, battle
+xx		1	18	impetus, -ûs, m.	charge, attack, rush
+x		1	18	pâx, pâcis, f.	peace
+x		1	18	sîgnum, -î, n.	"sign, mark (in var. senses); (mil.) standard, signal"
+xx		1	18	sîgnificô, -âre, -âvî, -âtum	to indicate by signs, announce
+x		1	18	victor, -ôris, m.	conqueror
+xx		1	18	victôria, -ae, f.	victory
+xx		1	18	vincô, -ere, vîcî, victum	to conquer, vanquish
+xx	d.	1	18	vinciô, -îre, vinxî, vinctum	to bind
+x		1	18	triumphus, -î, m.	triumph
+x		1	18	praeda, -ae, f.	booty, prey
+x		1	18	hostis, -is, mf.	"stranger, foreigner, enemy (public as opp. to ""inimicus"", a private enemy)"
+x		1	18	custôs, -ôdis, mf.	guard, watchman
+xx		1	18	custôdia, -ae, f.	protection, custody, garrison, etc.
+x		1	18	praesidium, -î, n.	"garrison; protection, guard"
+x		1	18	perîculum, -î, n.	danger, peril
+x		1	18	auxilium, -î, n.	"support, assistance; (pl.) auxiliary forces"
+x		1	19	cîvis, -is, mf.	citizen
+xx		1	19	cîvîlis, -e	belonging to a citizen, civil
+xx		1	19	cîvitâs, -âtis, f.	"citizenship; (particulary) state, community"
+x		1	19	iûs, iûris, n.	right, law
+xx		1	19	iûstitia, -ae, f.	justice, fairness
+xx		1	19	iûstus, -a, -um	right, just, fair
+xx		1	19	iniûria, -ae, f.	injustice, wrong, affront
+xx		1	19	iûdex, -icis, m.	judge, juror, arbiter
+xx		1	19	iûdicium, -î, n.	judgment, decision
+xx		1	19	lîs, lîtis, f. (gen. pl. -ium)	"(lit.) suit at law; (hence) damages"
+xx		1	19	lêx, lêgis, f.	law, statute, ordinance (made by Senate and People)
+x		1	19	carcer, -eris, m.	"prison; barriers, starting place"
+x		1	19	forum, -î, n.	"market-place; Roman forum or place of public meeting"
+x		1	19	cûria, -ae, f.	senate house
+x		1	19	prôvincia, -ae, f.	"province; (fig.) official duty, office, charge"
+x		1	19	corôna, -ae, f.	garland, chaplet, wreath (both lit. and fig.)
+x		1	20	fâs, n. (indecl.)	"divine right or law; (with inf.) permissible"
+xx		1	20	nefâs, n. (indecl.)	"(lit.) anything contrary to divine law; hence impiety, wickedness, etc."
+x		1	20	môs, môris, m.	manner, way, custom, habit
+x		1	20	decus, -oris, n.	"comeliness, beauty, grace; ornament, glory"
+x		1	20	mûnus, -eris, n.	"task, function, service; gift, offering"
+x		1	20	praemium, -î, n.	bounty, reward
+x		1	20	honor (or honôs), -ôris, m.	honor, praise, glory
+xx		1	20	honestus, -a, -um	honorable
+x		1	20	laus, -dis, f.	praise
+xx		1	20	laudô, -âre, -âvî, -âtum	to bestow praise, praise
+x		1	20	fâma, -ae, f.	"report rumor; fame, glory"
+xx	d.	1	20	famês, -is, f.	hunger, famine
+xx		1	20	glôria, -ae, f.	glory, fame
+x		1	20	grâtia, -ae, f.	"favor, goodwill; influence; thanks, gratitude"
+xx		1	20	grâtus, -a, -um	"acceptable, agreeable, pleasant; grateful"
+xx		1	20	ingrâtus, -a, -um	"not acceptable, disagreeable; unfeeling"
+x		1	21	clâdês, -is, f.	destruction, slaughter
+x		1	21	lûctus, -ûs, m.	grief, mourning (esp. as shown by outward signs)
+xx	d.	1	21	lûcus, -î, m.	"sacred grove; grove"
+x		1	21	lacrima, -ae, f.	tear
+x		1	21	scelus, -eris, n.	wicked deed, crime, sin
+x		1	21	fraus, -dis, f.	fraud, deception (in many senses)
+x		1	21	culpa, -ae, f.	guilt, fault, blame
+x		1	21	fûrtum, -î, n.	"theft; (lit.) thing stolen"
+x		1	21	însidiae, -ârum, f. (pl.)	"ambush, ambuscade; (fig.) stratagem, treachery; (lit.) a sitting against"
+x		1	21	venênum, -î, n.	"drug; poison, charm"
+x		1	21	error, -ôris, m.	"wandering; error, mistake, deception"
+xx		1	21	errô, -âre, -âvî, -âtum	"to go astray, wander; (fig.) err"
+x		1	21	crîmen, -inis, n.	"(lit.) verdict, decision; charge, accusation"
+x		1	21	poena, -ae, f.	penalty, punishment
+x		1	21	vulnus, -eris, n.	wound
+xx	d.	1	21	vultus, -ûs, m.	"look, expression, mien; face"
+x		1	21	verber, -eris, n.	"lash, whip; (reg. in pl.) stripes"
+xx		1	21	verberô, -âre, -âvî, -âtum	to lash (both lit. and fig.)
+x		1	22	mors, -tis, f.	death
+xx		1	22	mortuus, -a, -um	dead
+xx		1	22	mortâlis, -e	"liable to death, mortal; anything that has to do with humanity"
+xx		1	22	morior, morî, mortuus sum	to die
+xx		1	22	morbus, -î, m.	sickness, disease
+x		1	22	lêtum, -î, n.	"(poetry) death; ruin (often personified)"
+xx		1	22	nex, necis, f.	violent death, slaughter, murder
+x		1	22	fûnus, -eris, n.	"funeral; death, dead body, pyre, etc."
+xx		1	22	rogus, -î, m.	funeral pyre
+xx		1	22	sepulcrum, -î, n.	place of burial, tomb, grave
+xx		1	22	sepeliô, -îre, -pelîvî, -pultum	"to perform rites of sepulture (either by interring or cremation); bury"
+xx		1	22	tumulus, -î, m.	"(esp. of land) hillock, mound; (lit.) little swelling"
+xx	d.	1	22	tumultus, -ûs, m.	commotion, uprising
+xx		1	22	monumentum, -î, n.	"reminder; memorial, monument"
+x		1	22	mânês, -ium, m. (pl.)	"souls of the dead, spirits, shades; (used also of a single person); the underworld"
+x		1	23	nâtûra, -ae, f.	nature (in various senses, lit. and fig.)
+x		1	23	causa, -ae, f.	"cause, reason; occasion; case, lawsuit; party, faction; etc."
+x		1	23	mâteria, -ae, f.	timber, lumber
+x		1	23	rês, reî, f.	thing (used in innumerable senses and in very many phrases)
+x		1	23	pondus, -eris, n.	weight (both lit. and fig.)
+xx		1	23	môlês, -is, f.	"shapeless mass; massive structure, pile (of any kind); (esp.) dam, mole, dyke; (fig.) burden, etc."
+x		1	23	onus, -eris, n.	load, burden (lit. and fig.)
+xx		1	23	onerô, -âre, -âvî, -âtum	to load, burden
+x		1	23	côpia, -ae, f.	"supply, abundance; opportunity; (pl.) forces, esp. troops; supplies"
+x		1	23	locus, -î, m. (pl. -a, -ôrum, n.)	place (in many lit. and fig. senses)
+xx		1	23	locô, -âre, -âvî, -âtum	"to place, locate; let a contract"
+xx		1	23	situs, -ûs, m.	"situation, site; neglect, rust"
+x		1	23	spatium, -î, n.	space (both of place and, more commonly, of time)
+x		1	23	vîta, -ae, f.	life
+x		1	23	"vîs (sg. only acc. vim, abl. vî; pl. vîrês, -ium), f."	force, strength, energy
+xx	d.	1	23	vir, virî, m.	"man (opp. to woman); husband; hero"
+x		1	23	vicis (gen. sg.), vicem (acc. sg.), vice (abl. sg.)	"change, turn (in affairs); (""in vicem"") in exchange, in turn"
+x		1	23	fînis, -is, m.	"end, termination; boundary; (pl.) boundaries (usual sense in Caesar)"
+xx		1	23	fîniô, -îre, -îvî, -îtum	to limit, bound
+xx		1	23	initium, -î, n.	"beginning; (lit.) an entering"
+x		1	23	modus, -î, m.	measure, manner, kind
+x		1	23	quômodo	(adv.) in what manner, in what way, how
+x		1	23	exemplum, -î, n.	"sample, copy, example, etc.; (lit.) something taken out"
+x		1	23	ôrdô, -inis, m.	succession, order, class, rank, row, etc.
+x		1	23	condiciô, -ônis, f.	"agreement, terms; condition, station"
+x		1	23	discrîmen, -inis, n.	"(lit.) interval, distance apart, division, separation; decisive moment, crisis, risk"
+x		1	23	pars, partis, f.	part
+x		1	23	nêmô (nûllîus, nêminî, nêminem, nûllô)	no one
+x		1	23	nihil or nîl (indecl.)	nothing
+x		1	23	numerus, -î, m.	"number, amount; musical order, rhythm, strain"
+xx		1	23	numerô, -âre, -âvî, -âtum	"(lit.) to count, reckon, number; (of money) count out, pay out, pay; (lit.) reckon, number as one's own (i.e. to have, possess); account, reckon, esteem, consider as any thing"
+x		1	23	nômen, -inis, n.	"name; (lit.) means of knowing"
+xx		1	23	nôminô, -âre, -âvî, -âtum	to call by name, call, name
+x		1	23	color, -ôris, m.	color (in var. senses)
+x		1	23	odor, -ôris, m.	smell, odor, fragrance
+x		1	23	rota, -ae, f.	wheel
+x		2	1	egô (ego)	I
+xx		2	1	mê	"(acc.) me; (abl.) by/with/from me"
+xx		2	1	mêcum	with me
+xx		2	1	meus, -a, -um	(poss. adj.) my
+xx		2	1	mihi	to/for me
+x		2	1	nôs	we
+xx		2	1	nôbîs	"(dat.) to/for us; (abl.) by/with/from us"
+xx		2	1	noster, -tra, -trum	(poss. adj. pron.) our
+x		2	1	tû	you (sg.)
+xx		2	1	tê	"(acc.) you (sg.); (abl.) by/with/from you (sg.)"
+xx		2	1	têcum	with you (sg.)
+xx		2	1	tuus, -a, -um	your (sg.)
+xx		2	1	tibi	for you (sg.)
+x		2	1	vôs	you (pl.)
+xx		2	1	vôbîs	"(dat). for you (pl.); (abl.) by/with/from you (pl.)"
+xx		2	1	vester, -tra, -trum	your (pl.)
+x		2	1	sê or sêsê	oneself
+xx		2	1	sêcum	with oneself
+xx		2	1	sibi	for oneself
+xx		2	1	suus, -a, -um	(reflex. poss. adj.) his, his own, their, their own
+x		2	1	alius, -a, -ud (gen. alterîus, dat. aliî/alterî)	other, another
+xx		2	1	aliênus, -a, -um	"belonging to another, strange, foreign; (fig.) unfavorable; used as gen. of ""alius"""
+xx		2	1	aliter	otherwise
+xx		2	1	alter, -era, -erum (gen. alterîus, dat. alterî)	other of two, one of two, second
+xx		2	1	alternus, -a, -um	alternating, by turns
+xx		2	1	cêterus, -a, -um	the others, the rest
+x		2	1	hic, haec, hoc	"this; the latter"
+x		2	1	ille, illa, illud	"that one (opp. to ""hic""); the former"
+x		2	1	is, ea, id	"(determ. pron.) that one; he, she, it; (as antec. to rel.) such"
+x		2	1	îdem, eadem, idem	"the same; (followed by ""atque"" or the rel. pron.) as"
+x		2	1	iste, ista, istud	(demonst. pron. of second person, often with a tone of contempt) that (of thine)
+x		2	1	ipse, ipsa, ipsum	"self, selves; himself, herself, etc."
+x		2	1	uter, utra, utrum	"(interr. rel.) which of two; either of two"
+xx		2	1	uterque, utraque, utrumque	each of two
+x		2	1	quî, quis	who, which
+xx		2	1	cui	to whom, to which
+x		2	1	aliquis, aliquid	some, any
+x		2	1	quîcumque, quaecumque, quodcumque	(indef. rel. pron.) whoever, whichever, whatever
+x		2	1	quîdam, quaedam, quiddam (subst., quoddam, adj.)	(indef. pron.) a certain one, some one
+x		2	1	quîlibet, quaelibet, quidlibet (subst., quodlibet, adj.)	"anyone, without distinction, whom you will; no matter who"
+x		2	1	quisnam, quidnam	who, which, what pray/then
+x		2	1	quisquam, quidquam/quicquam	(indef. subst. pron.) any one
+x		2	1	quisque, quaeque, quidque (subst., quodque, adj.)	(indef. pron.) each one, every one
+x		2	1	quisquis, quidquid/quicquid (subst., quodquod, adj.)	(indef. pron.) whoever, whichever
+x		3	1	eô, îre, iî (îvî), itum	to go
+xx		3	1	abeô, -îre, -iî, -itum	to go away, depart
+xx		3	1	adeô, -îre, -iî, -itum	"to go to, visit; (fig.) consult; enter upon (e.g. ""hereditates""), undergo"
+xx		3	1	circumeô, -îre, -iî, -itum	to go around, go around among, inspect
+xx		3	1	exeô, -îre, -iî, -itum	to go forth
+xx		3	1	ineô, -îre, -iî, -itum	"to go in, enter, enter upon, undertake; (of time, esp. in partic.) begin"
+xx		3	1	obeô, -îre, -iî (-îvî), -itum	"to go toward, go to meet, traverse; (fig.) enter upon, undergo (in any sense); (with ""mortem"") die"
+xx		3	1	pereô, -îre, -iî, -itum	"(lit.) to go through; perish, be lost; also used as pass. of ""perdo"""
+xx		3	1	praetereô, -îre, -iî, -itum	to go by, pass, pass over
+xx		3	1	redeô, -îre, -iî, -itum	to go back, return
+xx		3	1	subeô, -îre, -iî, -itum	"to go under, go up to; (of the mind) occur to; (fig.) undergo, endure; (poetry) approach"
+xx		3	1	trânseô, -îre, -iî, -itum	to go across, cross
+x		3	1	petô, -ere, -îvî (-iî), -îtum	"(lit.) to fall upon, attack, assail, aim at; (fig.) seek, demand, ask for"
+xx		3	1	repeto, -ere, -îvî (-iî), -îtum	"to seek back, demand, exact; revisit; (fig.) call to mind, recollect; repeat"
+x		3	1	pergô, -ere, perrêxî, perrêctum	"to proceed; (lit.) to keep straight"
+x		3	1	properô, -âre, -âvî, -âtum	to hasten, speed
+x		3	1	currô, -ere, cucurrî, cursum	to run
+xx		3	1	concurrô, -ere, -(cu)currî, -cursum	to run together (in var. senses)
+xx		3	1	occurrô, -ere, -(cu)currî, -cursum	"to run to meet; (fig.) come into one's mind"
+xx		3	1	cursus, -ûs, m.	"course, advance; (lit.) a running"
+xx		3	1	currus, -ûs, m.	chariot
+x		3	1	fluô, -ere, flûxî, flûxum	to flow
+xx		3	1	flûmen, -inis, n.	stream, river
+xx		3	1	fluvius, -î, m.	"stream, river; (lit.) flowing"
+xx		3	1	flûctus, -ûs, m.	flood, billow, surf
+x		3	1	veniô, -îre, vênî, ventum	to come
+xx		3	1	adveniô, -îre, -vênî, -ventum	to come to, arrive at
+xx		3	1	adventus, -ûs, m.	"approach, arrival; (lit.) a coming to"
+xx		3	1	conveniô, -îre, -vênî, -ventum	"to come together, assemble; meet"
+xx		3	1	êveniô, -îre, -vênî, -ventum	"to come forth; happen (of things both good and bad)"
+xx		3	1	inveniô, -îre, -vênî, -ventum	"to come upon, find; (rarely) find out"
+xx		3	1	perveniô, -îre, -vênî, -ventum	to get through, arrive, reach
+x		3	1	cêdô, -ere, cessî, cessum	"to move, step; go away; yield, retreat (so reg. in Caesar)"
+xx		3	1	accêdô, -êre, -cessî, -cessum	"to go to, move to, approach; (fig.) be added (as pass. of ""addo""); (fig.) wax (opp. to wane)"
+xx		3	1	concêdô, -êre, -cessî, -cessum	"(lit.) to go with; retire, withdraw; (fig.) yield, submit; (occasionally) forgive"
+xx		3	1	dêcêdô, -êre, -cessî, -cessum	to go away from
+xx		3	1	discêdô, -êre, -cessî, -cessum	to go away, depart
+xx		3	1	excêdô, -êre, -cessî, -cessum	to go forth, withdraw
+xx		3	1	incêdô, -êre, -cessî, -cessum	to move in, move on (of dignified movement)
+xx		3	1	prôcêdô, -êre, -cessî, -cessum	to go forth, advance
+xx		3	1	recêdô, -êre, -cessî, -cessum	to step back, recede, recoil, withdraw, etc.
+x		3	1	vâdô, -ere, --, --	to go, walk, advance, etc.
+x		3	1	êvâdô, -ere, -vâsî, -vâsum	to go forth, escape
+x		3	1	vadum, -î, n.	"ford; shallow, shoal"
+x		3	1	vagus, -a, -um	"(lit.) strolling about, roaming, wandering, unfixed, unsettled, vagrant; (fig.) wandering, wavering, unsteady, inconstant, uncertain, vague"
+x		3	1	fugiô, -ere, fûgî, fugitûrus	to flee, escape
+xx		3	1	fuga, -ae, f.	flight, rout
+x		3	1	vîtô, -âre, -âvî, -âtum	to avoid, shun
+xx		3	1	vitium, -î, n.	flaw, defect, fault, crime
+x		3	1	appâreô, -êre, -uî, (-itûrus)	to appear, become visible
+x		3	1	lateô, -êre, -uî, --	"to lie hid, be hidden (in lit. and fig. senses); (with acc. of person in poetry) be hid from, unknown to"
+x		3	1	iaceô, -êre, -uî, --	to lie (e.g. on the ground)
+xx	d.	3	1	iaciô, -ere, iêcî, iactum	to throw
+x		3	1	incumbô, -ere, -cubuî, -cubitum	"to lie upon, lean upon; apply one's self to, bend one's energies to"
+xx		3	1	cubîle, -is, n.	bed, couch
+x		3	1	cadô, -ere, cecidî, câsûrus	"to fall; (fig.) be slain (in Caesar only in fig. sense)"
+xx		3	1	accidô, -ere, -cidî, --	"to fall to; happen (usually in a bad sense)"
+xx		3	1	incidô, -ere, -cidî, --	"to fall upon, fall into; happen"
+xx		3	1	câsus, -ûs, m.	"(lit.) a falling, fall; chance, accident"
+x		3	1	lâbor, lâbî, lâpsus sum	to glide, slip, slide
+x	d.	3	1	labor, -ôris, m.	toil, exertion (in both lit. and fig. senses)
+x		3	1	ruô, -ere, ruî, rutum (ruitûrus)	"(trans.) to throw down, overthrow; (intrans.) rush down, tumble down, rush (in almost any sense)"
+xx		3	1	ruîna, -ae, f.	downfall, collapse (both lit. and fig.)
+x		3	1	surgô, -ere, surrêxî, surrêctum	"(trans.) to raise; (intrans.) rise"
+x		3	1	orior, orîrî, ortus sum	"to arise; spring from, begin, etc."
+xx		3	1	exorior, -orîrî, -ortus sum	to rise up, appear, arise
+x		3	1	ascendô, -ere, -endî, -ênsum	to climb up, ascend
+x		3	1	dêscendô, -ere, -scendî, -scênsum	to climb down, descend
+x		3	1	stô, stâre, stetî, statum (statûrus)	to stand
+xx		3	1	astô, astâre, astitî, --	to stand by, stand near, stand
+xx		3	1	cônstô, -stâre, -stitî, -stâtûrus	"(lit.) stand with (i.e. be consistent, agree); be complete, regular; (impers.) cost; it is established, certain"
+xx		3	1	înstô, -stâre, -stitî, -stâtûrus	"to stand to/on; persist, press on/upon; impend, be at hand, etc."
+xx		3	1	obstô, -stâre, -stitî, -stâtûrus	to stand in the way of
+xx		3	1	praestô, -stâre, -stitî, -stitum (-stâtûrus)	"to stand in front, excel; exhibit, furnish"
+x		3	1	sedeô, -êre, sêdî, sessum	"to sit; (fig.) be fixed, settled; (sometimes) suit"
+xx		3	1	resîdô, -ere, -sêdî, -sessum	"to sit back, sit down; (fig.) settle down, sink; (also) cease"
+xx		3	1	sêdês, -is, f. (gen. pl. -um)	seat, abode, habitation (both lit. and fig.)
+x		3	1	maneô, -êre, mânsî, mânsum	to remain, abide
+x		3	1	habitô, -âre, -âvî, -âtum	"to occupy, inhabit, dwell in; (lit.) hold continually"
+x		3	1	occupô, -âre, -âvî, -âtum	"to take possession of, seize; (with inf.) get the start in, hurry to"
+x		3	1	intrô, -âre, -âvî, -âtum	to go within, enter
+xx		3	1	intrâ	(prep with acc.) within (of space and time)
+x		3	1	êgredior, -î, êgressus sum	to stride out, depart, disembark
+xx		3	1	ingredior, -î, ingressus sum	to step in, enter
+x		3	1	penetrô, -âre, -âvî, -âtum	to penetrate, react
+x		3	1	tangô, -ere, tetigî, tâctum	to touch (in var. senses)
+xx		3	1	contingô, -ere, -tigî, -tâctum	"to touch, be contiguous to; happen to"
+x		3	1	haereô, -êre, haesî, haesum	to stick
+x		3	1	sequor, -î, secûtus sum	to follow (in var. senses)
+xx		3	1	cônsequor, -î, -secûtus sum	to follow up, overtake, attain
+xx		3	1	persequor, -î, -secûtus sum	to follow through, pursue, press hard
+xx		3	1	secundus, -a, -um	"next, second; (fig.) favorable, successful; (lit.) following"
+x		3	1	comitor, -arî, -âtus sum	to attend, accompany
+x		3	2	moveô, -êre, môvî, môtum	to move (in many senses lit. and fig.)
+xx		3	2	removeô, -êre, -môvî, -môtum	to move back, withdraw, remove
+x		3	2	ferô, ferre, tulî, lâtum	"to bear (in many senses), carry, endure; declare"
+xx		3	2	afferô, afferre, attulî, allâtum	"to bring to, carry to (rare in lit. sense, usually fig. of reports, news, etc.); excite (of emotions)"
+xx		3	2	auferô, auferre, abstulî, ablâtum	to bear away, bear off, take away, remove, etc.
+xx		3	2	cônferô, cônferre, contulî, collâtum	"to bring together, collect; bring to, transport; shift, transfer, compare; (""se ~"") betake one's self"
+xx		3	2	dêferô, dêferre, dêtulî, dêlâtum	"to bear away, carry away; report"
+xx		3	2	differô, differre, distulî, dîlâtum	"to bear apart, differ; postpone; spread apart"
+xx		3	2	efferô, efferre, extulî, êlâtum	"to bear out, take out, put out; (fig.) extol; (pass.) be elated"
+xx		3	2	înferô, înferre, intulî, illâtum	"to bear in/upon/against (also in many fig. meanings); (""bellum ~"") attack in war"
+xx		3	2	offerô, offerre, obtulî, oblâtum	to present, offer, expose, etc.
+xx		3	2	perferô, -ferre, -tulî, -lâtum	"to bear through, carry through; (fig.) endure to the end; carry news, announce"
+xx		3	2	praeferô, -ferre, -tulî, -lâtum	"to bear before; place before, prefer; hand to; (fig.) show, reveal"
+xx		3	2	prôferô, -ferre, -tulî, -lâtum	to bring forward/forth, extend
+xx		3	2	referô, referre, rettulî, relâtum	"to bear back, bring back (in var. senses); (fig.) report, refer, announce, etc."
+x		3	2	trânsferô, -ferre, -tulî, -lâtum	"to carry over, transfer; put off"
+x		3	2	portô, -âre, -âvî, -âtum	to carry (a load)
+xx		3	2	portus, -ûs, m.	harbor, port
+xx		3	2	porta, -ae, f.	gate
+x		3	2	vehô, -ere, vêxî, vectum	"to carry; (pass.) be carried, ride, go, sail, etc. (according to context)"
+x		3	2	gerô, gerere, gessî, gestum	"to bear, carry; carry on, accomplish, manage, etc. (in a wide range of uses)"
+x		3	2	tollô, -ere, sustulî, sublâtum	"to raise, lift up; remove, destroy, etc."
+x		3	2	trahô, -ere, trâxî, tractum	to drag, draw (in both lit. and fig. senses)
+xx		3	2	dêtrahô, -ere, -trâxî, -tractum	to draw off, pull off, rob
+xx		3	2	tractô, -âre, -âvî, -âtum	"to handle; (lit.) draw frequently"
+x		3	2	dûco, -ere, dûxî, ductum	"to lead (in var. senses); (fig.) deem, consider, hold"
+xx		3	2	addûcô, -ere, -dûxî, -ductum	"to lead to; (fig.) induce; Vergil uses it of straining muscles or bow"
+xx		3	2	dêdûco, -ere, -dûxî, -ductum	"to lead away; (of ships) launch; (fig.) lead, bring into"
+xx		3	2	êdûco, -ere, -dûxî, -ductum	to lead forth (in all senses)
+xx		3	2	redûco, -ere, -dûxî, -ductum	to lead back
+xx		3	2	dux, ducis, m.	leader, guide, general
+x		3	2	mittô, -ere, mîsî, missum	to send, let go
+xx		3	2	admittô, -ere, -mîsî, -missum	"to let go, admit; (fig.) commit (with ""scelus"")"
+xx		3	2	âmittô, -ere, -mîsî, -missum	"to let go away, lose; send away, dismiss"
+xx		3	2	committô, -ere, -mîsî, -missum	"to join together (esp. ""proelium""); entrust; perform, do, allow"
+xx		3	2	dîmittô, -ere, -mîsî, -missum	to send apart/away, despatch, dismiss, let go
+xx		3	2	permittô, -ere, -mîsî, -missum	"to yield, allow, permit; (lit.) let go through"
+xx		3	2	prômittô, -ere, -mîsî, -missum	"to permit to grow; (fig:) proffer; promise, agree; (lit.) let go forth"
+xx		3	2	remittô, -ere, -mîsî, -missum	"to send back, let go back; (fig.) relax, weaken, etc."
+x		3	2	mandô, -âre, -âvî, -âtum	"to hand over, commission, etc.; (lit.) give into the hands of"
+xx		3	2	commendô, -âre, -âvî, -âtum	"to commit, entrust; commend, recommend"
+x		3	2	pellô, -ere, pepulî, pulsum	to strike, beat, push, drive (in var. lit. and fig. senses)
+xx		3	2	expellô, -ere, -pulî, -pulsum	to push out, expel
+xx		3	2	impellô, -ere, -pulî, -pulsum	"to drive on, impel; (more often fig.) excite, urge on"
+xx		3	2	pulsô, -âre, -âvî, -âtum	"to beat, lash, etc.; (fig.) disturb"
+x		3	2	agô, -ere, êgî, âctum	"to drive, carry on, do, act; (fig.) treat, discuss; (of time) spend"
+xx		3	2	agitô, -âre, -âvî, -âtum	to drive, (esp. of hunters) pursuse, hound (lit. and fig.)
+xx		3	2	agmen, -inis, n.	"line of march; army on the march; (fig.) movement, course"
+x		3	2	côgô, -ere, coêgî, coâctum	"(lit.) to drive together, gather together; force, compel"
+xx		3	2	exigô, -ere, -êgî, -âctum	"to drive out; exact, collect; (of time) spend, finish up"
+xx		3	2	peragô, -ere, -êgî, -âctum	"(lit.) to drive through; finish; accomplish"
+xx		3	2	urgeô, -êre, ursî, --	to drive, impel, press hard, urge
+x		3	2	iaciô, -ere, iêcî, iactum	to throw
+xx		3	2	adiciô, -ere, -iêcî, -iectum	to add to, construct near to, be near to
+xx		3	2	dêiciô, -ere, -iêcî, -iectum	to throw or cast down (both lit. and fig.)
+xx		3	2	iniciô, -ere, -iêcî, -iectum	"to throw in/on; inspire, infuse"
+xx		3	2	obiciô, -ere, -iêcî, -iectum	to throw in one's way (in var. lit. and fig. senses)
+xx		3	2	prôiciô, -ere, -iêcî, -iectum	"to throw forward/forth, hurl; (fig.) renounce"
+xx		3	2	subiciô, -ere, -iêcî, -iectum	"(lit.) to throw under; drive in, thrust up, etc.; (fig.) expose, subject; subjoin, reply"
+xx		3	2	trâiciô, -ere, -iêcî, -iectum	"to throw across; pass over; pierce"
+xx		3	2	iactô, -âre, -âvî, -âtum	"to throw often, fling, toss; (of words) bandy, vaunt"
+xx		3	2	ictus, -ûs, m.	"blow, stroke; (lit.) a striking"
+xx	d.	3	2	iaceô, -êre, -uî, --	to lie
+x		3	2	dô, dare, dedî, datum	to give, put (latter meaning rare except in compounds)
+xx		3	2	addô, -ere, -didî, -ditum	"to give to, add; (fig.) add (the remark)"
+xx		3	2	circumdô, -dare, -dedî, -datum	to put around
+xx		3	2	prôdô, -ere, -didî, -ditum	"to give forth, publish, hand down; give over, betray"
+xx		3	2	reddô, -ere, -didî, -ditum	"to give back, return; render"
+xx		3	2	subdô, -ere, -didî, -ditum	"to put, place, set, lay under; subject, subdue; substitute"
+xx		3	2	trâdô, -ere, -didî, -ditum	"to give over, hand over; entrust, yield"
+xx		3	2	dônô, -âre, -âvî, -âtum	to present (as a gift)
+xx		3	2	dônum, -î, n.	gift, present
+x		3	2	praebeô, -êre, -buî, -bitum	"to afford, furnish; (lit.) hold in front"
+x		3	2	tribuô, -ere, -uî, -ûtum	to assign, bestow, grant, etc.
+x		3	2	pônô, -ere, posuî, positum	to put down, put, place, establish, etc. (in var. senses)
+xx		3	2	appônô, -ere, -posuî, -positum	"to put, place, etc., at/by/beside/near a person or thing; (of food) serve up, set before one"
+xx		3	2	compônô, -ere, -posuî, -positum	"to put together; build, construct, arrange; (fig.) adjust, quiet, appease; (of burial) lay away"
+xx		3	2	dêpônô, -ere, -posuî, -positum	to put down, put aside, put away (both lit. and fig.)
+xx		3	2	impônô, -ere, -posuî, -positum	"to put in/on/upon; impose, levy upon, etc."
+xx		3	2	prôpônô, -ere, -posuî, -positum	to put forward, set forth, propose, present, etc.
+x		3	2	iungô, -ere, iûnxî, iûnctum	to join (in many lit. and fig. senses)
+xx		3	2	iugum, -î, n.	"yoke; ridge, chain of hills; summit"
+xx		3	2	coniungô, -ere, -iûnxî, -iûnctum	to join together, unite
+xx		3	2	coniûnx (coniux), -iugis, mf.	consort, spouse, husband or wife
+xx		3	2	marîtus, -î, m.	"married man, husband; (freely) lover, suitor"
+xx		3	2	uxor, -ôris, f.	"wife (Vergil uses ""coniunx"")"
+x		3	2	nectô, -ere, nex(u)î, nexum	to bind, unite
+x		3	2	fîgô, -ere, fîxî, fîxum	"to fix, fasten; set up, establish; transfix, shoot"
+x		3	2	misceô, -êre, miscuî, mixtum	to mix, mingle
+x		3	2	mergô, -ere, mersî, mersum	"to dip, immerse; (fig.) hide, sink, overwhelm"
+x		3	2	pendô, -ere, pependî, pênsum	"to weigh, hang, suspend; pay"
+xx		3	2	suspendô, -ere, -pendî, -pênsum	to hang up
+xx		3	2	pendeô, -êre, pependî, --	to hang, be suspended (lit. and fig.)
+xx		3	2	impendeô, -êre, --, --	to overhang, impend, threaten
+x		3	2	induô, -ere, -uî, -ûtum	"to put on (of clothing); (with ""se"" and dat.) impale one's self on"
+x		3	2	edô, -ere (or êsse), êdî, êsum	to eat
+xx	d.	3	2	êdô, -ere, -didî, -ditum	to put/set forth, state, explain
+x		3	2	bibô, -ere, bibî, --	to drink
+x		3	2	hauriô, -îre, hausî, haustum	"to draw (any fluid); hence in var. fig. senses"
+x		3	2	fundô, -ere, fûdî, fûsum	"to pour (in var. senses); scatter, disperse, rout"
+xx		3	2	effundô, -ere, -fûdî, -fûsum	to pour out/forth (in var. senses lit. and fig.)
+x		3	2	lîbô, -âre, -âvî, -âtum	"to take a little; taste, sip, touch; (of wine) pour a libation; (fig.) present, offer"
+x		3	2	capiô, -ere, cêpî, captum	to take, seize (in many lit. and fig. senses)
+xx		3	2	accipiô, -ere, -cêpî, -ceptum	"to take to, i.e. receive, accept (common in lit. and fig. senses); (fig.) suffer (as ""calamitatem""); learn"
+xx		3	2	concipiô, -ere, -cêpî, -ceptum	"to take up, receive, incur; conceive, give birth to; imagine, understand, plan"
+xx		3	2	dêcipiô, -ere, -cêpî, -ceptum	"to catch, ensnare; (fig.) deceive"
+xx		3	2	excipiô, -ere, -cêpî, -ceptum	"to take out/up; except, relieve"
+xx		3	2	incipiô, -ere, -cêpî, -ceptum	to take on, begin
+xx		3	2	percipiô, -ere, -cêpî, -ceptum	"to gain, acquire; (fig.) hear, learn"
+xx		3	2	recipiô, -ere, -cêpî, -ceptum	"to take back, receive (esp. what belongs to one or is due one); (loosely) receive"
+xx		3	2	suscipiô, -ere, -cêpî, -ceptum	to take up, undertake (in var. senses)
+xx		3	2	captîvus, -a, -um	captive, prisoner
+x		3	2	rapiô, -ere, rapuî, raptum	to tear, seize, snatch (in var. lit. and fig. senses)
+xx		3	2	corripiô, -ere, -ripuî, -reptum	to snatch up, seize, press on, etc. (of any hurried attack)
+xx		3	2	êripiô, -ere, -ripuî, -reptum	"to snatch away; save, rescue"
+x		3	2	carpô, -ere, carpsî, carptum	to pluck (in lit. and fig. senses)
+x		3	2	dêprehendô, -ere, -endî, -ênsum	"to catch suddenly or in the act; surprise, descend upon"
+x		3	2	sûmô, -ere, sûmpsî, sûmptum	to take up, take (in many senses)
+xx		3	2	cônsûmô, -ere, -sûmpsî, -sûmptum	"use up, consume; (lit.) take together"
+x		3	2	emô, emere, êmî, êmptum	"(fig.) buy; (lit.) to take (but only in compounds)"
+x		3	2	habeô, -êre, -uî, -itum	"to have (in the most general sense); hold, maintain; (fig.) deem; designate"
+xx		3	2	adhibeô, -êre, -uî, -itum	"to have at hand; apply"
+xx		3	2	prohibeô, -êre, -uî, -itum	"to hold forward; keep away, restrain"
+x		3	2	possideô, -êre, -sêdî, -sessum	to be in possession of, get possession of
+x		3	2	teneô, -êre, tenuî, tentum	to hold (in every sense, lit. and fig.)
+xx		3	2	contineô, -êre, -tinuî, -tentum	"(lit.) hold together; contain; bound, limit, restrain, etc. in many senses"
+xx		3	2	obtineô, -êre, -tinuî, -tentum	"to hold fast, hold; get a hold on, obtain"
+xx		3	2	pertineô, -êre, -tinuî, --	"to extend through; (fig.) lead to, pertain to, bear upon, etc."
+xx		3	2	retineô, -êre, -tinuî, -tentum	"to hold back, detain; maintain, keep"
+xx		3	2	sustineô, -êre, -tinuî, -tentum	to hold under, i.e. hold up, sustain (in many senses)
+x		3	2	relinquô, -ere, -lîquî, -lictum	to leave behind, abandon
+xx		3	2	reliquus, -a, -um	remaining, rest
+xx		3	2	linquô, -ere, lîquî, --	"(poetry) to leave (both lit. and fig.; the prose word is ""relinquo"")"
+x		3	2	dêserô, -ere, -seruî, -sertum	to disjoin, leave off, give up, abandon
+x		3	2	vendô, -ere, -didî, -ditum	"to put up for sale; sell (pass. is ""veneo"")"
+x		3	2	pandô, -ere, pandî, passum (pânsum)	"to spread, spread out; (fig.) expand, etc."
+x		3	2	înstruô, -ere, -strûxî, -strûctum	"(lit.) heap up; arrange, marshall; load; (fig.) set in order, plan, contrive"
+x		3	2	sternô, -ere, strâvî, strâtum	"to strew, spread out, stretch out; (fig.) overthrow; devastate"
+x		3	2	spargô, -ere, -rsî, -rsum	to scatter (in many senses)
+x		3	2	quatiô, -ere, --, quassum (perf. -cussî only in composita)	to shake (both lit. and fig.)
+x		3	2	vertô, -ere, -rtî, -rsum	"to turn (in all senses); (pass.) revolve"
+xx		3	2	âvertô, -ere, -vertî, -versum	"to turn from, turn away; (fig.) estrange"
+xx		3	2	adversus, -a, -um	"(lit.) turned towards; facing, opposed; unfavorable"
+xx		3	2	convertô, -ere, vertî, -versum	to turn about, turn, change
+xx		3	2	dîversus, -a, -um	"turned apart/away; different, diverse"
+xx		3	2	revertor, -î, reversus sum (or revertô, -ere, -vertî)	to turn back, return (usually deponent except in perf.)
+xx		3	2	vertex (or vortex), -icis, m.	"whirl; point/top of a whirl; summit, head, height (also ""vortex"")"
+xx		3	2	versô, -âre, -âvî, -âtum	"to turn often, keep turning; (pass.) move, be busy; dwell; conduct one's self"
+x		3	2	volvô, -ere, volvî, volûtum	"to roll, twist (in every way); (fig.) turn over, revolve (e.g. ""animo"")"
+x		3	2	aperiô, -îre, -ruî, -rtum	"uncover, open (both fig. and lit.; opp. ""operio"")"
+xx		3	2	comperiô, -îre, -perî, -pertum	"(lit.) make out; ascertain, learn"
+xx		3	2	experior, -îrî, expertus sum	to try thoroughly, test, experience
+xx		3	2	operiô, -îre, -eruî, -ertum	to hide, cover up
+xx		3	2	reperiô, -îre, repperî, repertum	to find out (after search)
+x		3	2	claudô, -ere, clausî, clausum	to close, shut
+x		3	3	sum, esse, fuî, futûrum	to be, exist
+x		3	3	absum, abesse, âfuî, âfutûrus	to be away, be absent
+x		3	3	adsum (assum), adesse, -fuî (affuî), -futûrus (affutûrus)	to be present, be at hand, assist
+x		3	3	dêsum, deesse, dêfuî	to be lacking, missing
+x		3	3	prôsum, prôdesse, prôfuî	"to be profitable (opp. ""obsum"")"
+x		3	3	supersum, superesse, superfuî	to be over, remain, survive, etc.
+x		3	3	futûrus, -a, -um	about to be, future
+x		3	3	possum, posse, potuî	to be able, can
+x		3	3	potêns, potentis	mighty, powerful, potent
+x		3	3	potentia, -ae, f.	power, strength
+x		3	3	potestâs, -âtis, f.	"power (just and lawful as opp. to ""potentia"")"
+x		3	3	potis, -e	able, powerful (rare except in comp. and sup.)
+x		3	3	potior, -ius	"(adj.) to be preferred; that may/can be preferred; preferable"
+x		3	3	potissimum	chiefly, principally, especially, in preference to others, above all, most of all
+x		3	3	mereô, -êre, -uî, -itum	"to deserve, merit; serve (as a soldier)"
+x		3	3	nâscor, -î, nâtus sum	to be born (both in lit. and many fig. senses)
+xx		3	3	nâtus, -î, m. (nâta, -ae, f.)	"(of persons) son, daughter; (of animals) a male/female young one; (pl.) offspring, young, both male and female"
+x		3	3	vîvô, -ere, vîxî, vîctûrus	to live, subsist
+xx		3	3	vivus, -a, -um	alive, living
+xx		3	3	convîvium, -î, n.	"banquet, feast; (lit.) a living together"
+x		3	3	spîrô, -âre, -âvî, -âtum	to breathe, blow (in var. senses of human beings, animals, liquids, odors, etc.)
+xx		3	3	spîritus, -ûs, m.	"breathing, breath; breath of life, life; high spirit, pride, courage"
+x		3	3	exsistô (existô), -ere, -stitî, -stitum	"to stand forth, rise out, arise; exist"
+x		3	3	crêscô, -ere, crêvî, crêtum	(intrans.) to grow, increase
+xx		3	3	augeô, -êre, auxî, auctum	"(trans.) to increase; (fig.) exalt"
+x		3	3	abundô, -âre, -âvî, -âtum	"(lit. of liquids) to overflow; (fig.) be very abundant or numerous; to be rich, have abundance"
+x		3	3	pateô, -êre, -uî, --	to lie open, extend, spread
+x		3	3	vireô, -êre, -uî, --	to be green
+xx		3	3	viridis, -e	verdant, green
+x		3	3	palleô, -êre, -uî, --	to be/look ash-coloured, wan, pale
+x		3	3	rubeô, -êre, -uî, --	to grow red, redden, blush, colour up
+x		3	3	ârdeô, -êre, ârsî, ârsum	"to blaze; glow (with eagerness, anger, etc.)"
+xx		3	3	ârdor, -ôris, m.	"a burning; (fig.) zeal"
+xx		3	3	arduus, -a, -um	"high, steep; (fig.) difficult; (of disposition) proud"
+x		3	3	ûrô, -ere, ussî, ustum	"to burn (in both lit. and fig. senses; trans. as opp. to ""ardeo"", intrans.)"
+x		3	3	fulgeô, -êre, fulsî, --	to shine brightly, gleam, flash
+xx		3	3	fulmen, -inis, n.	"lightning; thunderbolt"
+x		3	3	lûceô, -êre, lûxî, --	to be light, gleam, shine
+xx		3	3	lûcidus, -a, -um	full of light, bright, shining
+xx		3	3	lûmen, -inis, n.	a light (in var. senses)
+xx		3	3	lûna, -ae, f.	moon
+xx		3	3	lûx, lûcis, f.	light (of day)
+x		3	3	micô, -âre, -uî, --	"to move quickly to and fro, dart; quiver, gleam (esp. of light), flash"
+x		3	3	niteô, -êre, -uî, --	to shine, glitter, gleam
+xx		3	3	nitidus, -a, -um	bright, shining
+x		3	3	careô, -êre, -uî, -itûrus	to be without, want
+xx		3	3	egeô, -êre, -uî, --	to be destitute, lack
+x		3	3	parcô, -ere, pepercî (parsî), parsûrus	to spare, be sparing of
+x		3	3	vacô, -âre, -âvî, -âtum	"to be empty, open, unoccupied; (with inf.) be leisure for"
+xx		3	3	vacuus, -a, -um	empty
+x		3	3	dormiô, -îre, -îvî, -îtum	to sleep
+x		3	3	imitor, -ârî, -âtus sum	to imitate
+xx		3	3	simulô, -âre, -âvî, -âtum	to make like, pretend
+xx		3	3	simulâcrum, -î, n.	effigy, image
+x		3	4	mûtô, -âre, -âvî, -âtum	to change
+x		3	4	flectô, -ere, flexî, flexum	to bend, turn (in both lit. and fig. senses)
+x		3	4	torqueô, -êre, torsî, tortum	to twist, wind (in var. lit. and fig. senses)
+x		3	4	tendô, -ere, tetendî, tentum (tênsum)	"to stretch (in many senses, lit. and fig.; used both trans. and intrans.)"
+xx		3	4	intendô, -ere, -tendî, -tentum	"to stretch out, strain; (rarely) determine (with inf.)"
+xx		3	4	ostendô, -ere, -tendî, -tentum (-tênsum)	"to stretch towards, hold out; expose to view, show (in many senses)"
+x		3	4	terô, -ere, trîvî, trîtum	to rub
+x		3	4	percutiô, -ere, -cussî, -cussum	"(lit.) to strike through; smite; (of the mind) affect deeply"
+x		3	4	premô, -ere, pressî, pressum	to press, press hard, pursue, overwhelm, etc.
+xx		3	4	opprimô, -ere, -pressî, -pressum	"(lit.) press against; crush, overwhelm; (fig.) surprise"
+x		3	4	regô, -ere, rêxî, rêctum	"to guide, direct (in lit. and fig. senses); esp. rule"
+xx		3	4	dîrigô, -ere, -rêxî, -rêctum	to turn, direct, guide
+xx		3	4	êrigô, -ere, -rêxî, -rêctum	to raise up, rear
+xx		3	4	porrigô, -ere, -rêxî, -rêctum	"to reach forth; (pass.) extend"
+xx		3	4	rêctus, -a, -um	direct, straight (both lit. and fig.)
+xx		3	4	rêx, rêgis, m.	king
+xx		3	4	rêgînâ, -ae, f.	"queen; (lit.) ruling woman"
+xx		3	4	rêgius, -a, -um	kingly, royal
+xx		3	4	regiô, -ônis, f.	"(lit.) direction, line; boundary, limit; district, region"
+xx		3	4	rêgnô, -âre, -âvî, -âtum	to reign
+xx		3	4	rêgnum, -î, n.	"royal authority, kingship; kingdom, realm"
+x		3	4	vinciô, -îre, vinxî, vinctum	to bind
+xx		3	4	vinculum, -î, n.	bond, fetter, tie
+x		3	4	cingô, -ere, cinxî, cinctum	to encircle, surround, gird
+x		3	4	solvô, -ere, solvî, solûtum	"to loosen, unbind, release (in many senses); in Caesar only of making sail with ships; (in prose often) perform, pay, fulfil"
+xx		3	4	absolvô, -ere, -solvî, -solûtum	"to loose from something, unbind, unfasten, untie, detach; (fig.) set free, clear, extricate; (law) absolve, acquit, declare innocent or free"
+x		3	4	dîvidô, -ere, -vîsî, -vîsum	to divide, separate
+x		3	4	tegô, -ere, têxî, têctum	"to cover; conceal"
+xx		3	4	têctum, -î, n.	"a covered place; roof; building, house"
+x		3	4	pingô, -ere, pînxî, pictum	"to paint; embroider and var. similar senses"
+x		3	4	temperô, -âre, -âvî, -âtum	"to combine (in due proportions), attemper; regulate, adjust; restrain, abstain"
+x		3	4	ex(s)tinguô, -ere, -înxî, -înctum	"to put out, quench; kill, destroy"
+x		3	4	torreô, -êre, torruî, tostum	"to parch, scorch; (of a stream) rush"
+x		3	4	excitô, -âre, -âvî, -âtum	"(lit.) raise up, erect; (fig.) stir up, rouse"
+xx		3	4	citus, -a, -um	"swift; (lit.) stirred up"
+x		3	4	exerceô, -êre, -uî, -itum	to keep in motion, train, exercise, carry on
+xx		3	4	exercitus, -ûs, m.	"(lit.) training; (fig.) army"
+x		3	4	parô, -âre, -âvî, -âtum	"to prepare, get ready; acquire"
+xx		3	4	comparô, -âre, -âvî, -âtum	"to get ready, provide; compare"
+xx	d.	3	4	pâreô, -êre, -uî, -itûrus	to obey
+xx	d.	3	4	pariô, -ere, peperî, partum (paritûrus)	"to bring forth, give birth to, bear; accomplish, effect"
+x		3	5	faciô, -ere, fêcî, factum	to do, make (in many senses and phrases)
+xx		3	5	afficiô, -ere, -fêcî, -fectum	"to do to (a person); affect, visit with"
+xx		3	5	cônficiô, -ere, -fêcî, -fectum	"(lit.) to make together; accomplish, complete (in var. senses); do up, exhaust"
+xx		3	5	dêficiô, -ere, -fêcî, -fectum	"(lit.) to make away from; fail, give out; revolt from"
+xx		3	5	efficiô, -ere, -fêcî, -fectum	"to work out, bring about, effect, complete; render"
+xx		3	5	interficiô, -ere, -fêcî, -fectum	to make away with, kill, put to death
+xx		3	5	perficiô, -ere, -fêcî, -fectum	to bring to conclusion, accomplish
+xx		3	5	praeficiô, -ere, -fêcî, -fectum	to put at head of/over
+xx		3	5	prôficiô, -ere, -fêcî, -fectum	to accomplish, gain
+xx		3	5	reficiô, -ere, -fêcî, -fectum	to make over, repair, refresh
+xx		3	5	sufficiô, -ere, -fêcî, -fectum	"to supply, afford; be able"
+xx		3	5	fîô, fierî (fîerî), factus sum	"to become (used as pass. of ""facio"" in present system)"
+xx		3	5	facilis, -e	"(lit.) doable; practicable, easy"
+xx		3	5	officium, -î, n.	"service, kindness; duty; (lit.) work-doing"
+x		3	5	fingô, -ere, fînxî, fictum	"to shape; invent; think"
+x		3	5	condô, -ere, -didî, -ditum	"to put together, form; build, found; compose; put by, store up; conceal"
+x		3	5	creô, -âre, -âvî, -âtum	"to bring forth, produce, create; (of officials) elect, choose"
+x		3	5	ûtor, ûtî, ûsus sum	to use, employ (with abl.)
+xx		3	5	ûsus, -ûs, m.	"use, advantage; experience"
+xx		3	5	ûsus est	it is necessary (with abl.)
+xx		3	5	ûtilis, -e	useful
+xx		3	5	ûtilitâs, -âtis, f.	usefulness, advantage
+x		3	5	ôrnô, -âre, -âvî, -âtum	"to fit out, equip; esp. embellish, adorn (both lit. and fig.)"
+x		3	5	lavô, -âre, lâvî, lautum (lavâtum)	to wash, sprinkle
+x		3	5	pâscô, -âre, pâvî, pâstum	"to cause to feed, pasture (esp. of animals); feed on, eat, consume (fig. of persons, elements, etc.)"
+xx		3	5	pâstor, -ôris, m.	"feeder; esp. shepherd"
+x		3	5	alô, -ere, aluî, altum (alitum)	"to nourish, feed; strengthen, sustain"
+xx		3	5	almus, -a, -um	"(lit.) fostering, nourishing; (fig.) graciously, kindly, propitious (usually of gods and human beings, but also of ""lux"" and ""dies"")"
+xx		3	5	altus, -a, -um	"(lit.) nourished; high, lofty; deep"
+x		3	5	colô, -ere, coluî, cultum	"to till, cultivate; dwell in; (fig.) cultivate, cherish, worship, etc."
+x		3	5	cultus, -ûs, m.	"civilization; appearance"
+x		3	5	mûniô, -îre, -îvî, -îtum	"to perform, do; build, fortify; (lit.) do a task"
+x		3	5	dêfendô, -ere, -endî, -ênsum	to thrust off, ward off, defend
+x		3	5	serviô, -îre, -îvî, -îtum	to be a slave, serve
+xx		3	5	servitium, -î, n.	"slavery; (pl.) bodies of slaves"
+xx		3	5	servus, -î, m.	slave
+xx		3	5	servô, -âre, -âvî, -âtum	"to save; keep, guard, to watch over, observe"
+x		3	6	noceô, -êre, -uî, -itum	to harm
+x		3	6	caedô, -ere, cecîdî, caesum	"to cause to fall; fell; (fig.) kill"
+xx		3	6	caedês, -is, f.	"a cutting; (regl.) killing, slaughter"
+x		3	6	occîdô, -ere, -cîdî, -cîsum	to cut down, kill
+x		3	6	laedô, -ere, laesî, laesum	to injure by striking, hurt
+x		3	6	lacerô, -âre, -âvî, -âtum	to tear, mutilate
+x		3	6	feriô, -îre, --, -- (as perfect use îcô or percûtiô)	to smite, strike
+xx	d.	3	6	ferô, ferre, tulî, lâtum	"to bear (in many senses), carry, endure; declare"
+x		3	6	pûgnô, -âre, -âvî, -âtum	to fight
+xx		3	6	corrumpô, -ere, -rûpî, -ruptum	to break up, destroy, ruin, spoil, etc.
+x		3	6	frangô, -ere, frêgî, frâctum	to break, shatter (in both lit. and fig. senses)
+x		3	6	neglegô, -ere, -lêxî, lêctum	"to disregard, neglect (in var. senses); (lit.) not choose"
+x		3	6	perdô, -ere, -didî, -ditum	"to destroy, loose (lit. and fig.); (lit.) put through"
+x		3	6	peccô, -âre, -âvî, -âtum	to commit a wrong, injure
+x		3	6	damnô, -âre, -âvî, -âtum	"to inflict loss; declare guilty, comdemn"
+xx		3	6	damnum, -î, n.	"hurt, harm, damage, injury, loss; (in civil law) fine, penalty"
+x		3	7	oportet, -êre, -uit	it behooves, ought to
+x		3	7	dêbeô, -êre, -uî, -itum	"to owe to; be obliged to; (lit.) have from"
+x		3	7	decet, -êre, decuit	it becomes, behooves
+x		3	7	licet, -êre, -uit (licitum est)	it is permitted
+x		3	7	cônor, -ârî, -âtus sum	to attempt, try
+x		3	7	temptô, -âre, -âvî, -âtum	"to try, test; attempt"
+x		3	7	coepî, coepisse, coeptum	"to have begun; used often as perfect of ""incipio"""
+x		3	7	cessô, -âre, -âvî, -âtum	"to move back, be idle, delay, loiter, hesitate; cease"
+x		3	8	dîcô, -ere, dîxî, dictum	to say, state, speak
+xx		3	8	indicô, -âre, -âvî, -âtum	"to point out, show, make known, etc.; (rarely) betray, accuse"
+x		3	8	âiô, ais, ait, aiunt	I (you, he/she, they) affirm, maintain, say yes
+x		3	8	inquam, inquis, inquit, inquiunt	"quoth I (you, he/she, they); regularly inserted in Oratio Recta"
+x		3	8	loquor, -î, locûtus sum	to speak, talk
+xx		3	8	êloquentia, -ae, f.	eloquence
+x		3	8	fateor, -êrî, fassus sum	to own, admit, confess
+xx		3	8	cônfiteor, -êrî, -fessus sum	to confess, admit
+x		3	8	narrô, -âre, -âvî, -âtum	to relate, recount, narrate
+x		3	8	nûntiô, -âre, -âvî, -âtum	to give news, announce
+xx		3	8	nûntius, -î, m.	"messenger; news"
+x		3	8	respondeô, -êre, -spondî, -spônsum	"to reply, make answer; (rarely) correspond to; (lit.) pledge/vow in return"
+x		3	8	quaerô, -ere, -sîvî, -sîtum	"to search, seek; (fig.) ask, inquire"
+xx		3	8	queror, -î, questus sum	to complain of, lament
+xx		3	8	requîrô, -ere, -sîvî, -sîtum	"to seek again, search for, demand; (occasionally) miss, need"
+x		3	8	rogô, -âre, -âvî, -âtum	to ask, beg, request
+x		3	8	ôrô, -âre, -âvî, -âtum	to pray, entreat, plead
+xx		3	8	ôrâtiô, -ônis, f.	a pleading, speech, address
+xx		3	8	ôrâtor, -ôris, m.	pleader, orator, spokesman
+x		3	8	precor, -ârî, -âtus sum	to pray, supplicate, invoke
+xx		3	8	prex, precis, f. (mostly used in pl., in sg. only. dat., acc., abl.)	"prayers, entreaties (reg. in plural; sing. not in nom., rare in other cases)"
+x		3	8	cônsulô, -ere, -luî, -ltum	"to plan, deliberate consult; take thought for"
+xx		3	8	cônsilium, -î, n.	"plan, design, resolve; (not unfrequently) council, deliberative body; prudence, discretion"
+xx		3	8	cônsul, -is, m.	consul (highest magistrate at Rome)
+x		3	8	moneô, -êre, -uî, -itum	to warn, advise
+x		3	8	hortor, -âri, -âtus sum	to urge strongly, advise, exhort
+x		3	8	iubeô, -êre, iussî, iussum	to bid, order
+x		3	8	imperô, -âre, -âvî, -âtum	"to command; control, impose commands upon"
+xx		3	8	imperâtor, -ôris, m.	commander, general
+xx		3	8	imperium, -î, n.	"command; chief command, power, control"
+x		3	8	vetô, -âre, -uî, -itum	to forbid
+x		3	8	negô, -âre, -âvî, -âtum	to say no, deny, refuse
+x		3	8	iûrô, -âre, -âvî, -âtum	to take oath, swear
+x		3	8	canô, -ere, cecinî, cantum	to sing
+xx		3	8	cantô, -âre, -âvî, -âtum	"to sing; play on an instrument"
+xx		3	8	cantus, -ûs, m.	song, music
+xx		3	8	carmen, -inis, n.	song
+x		3	8	sonô, -âre, -nuî, -nitum	to sound, resound (in var. lit. and fig. senses)
+xx		3	8	sonus, -î, m.	sound, noise
+xx		3	8	sonitus, -ûs, m.	sounding, sound, noise, dine, etc.
+x		3	8	vocô, -âre, -âvî, -âtum	to call, name
+xx		3	8	revocô, -âre, -âvî, -âtum	to call back, recall (both lit. and fig.)
+xx		3	8	vôx, vôcis, f.	"voice; utterance, word"
+x		3	8	appellô, -âre, -âvî, -âtum	to accost, call, call upon
+x		3	8	sileô, -êre, -uî, --	to be/keep quiet, still, silent, etc.
+xx		3	8	silentium, -î, n.	silence, stillness (reg. plural)
+x		3	8	taceô, -êre, -uî, -itum	to be silent
+xx		3	8	tacitus, -a, -um	silent
+x		3	9	videô, -êre, vîdî, vîsum	"to see; (pass.) be seen, seem, appear"
+xx		3	9	invideô, -êre, -vîdî, -vîsum	to look on, envy
+xx		3	9	invidia, -ae, f.	envy, jealousy, hatred
+xx		3	9	vîsô, -ere, vîsi, --	to look at, visit (reg. in gerund)
+x		3	9	cernô, -ere, crêvî, crêtum	"(lit.) to separate (rare); (fig. sense of sight) discern, distinguish; (of the mind) decide; (rarely) fight"
+xx		3	9	dêcernô, -ere, -crêvî, -crêtum	to determine, decide, decree
+x		3	9	tueor, -êrî, tuitus sum (tûtus sum)	"to look at; protect"
+xx		3	9	intueor, -êrî, -tuitus sum	to look closely upon, admire
+xx		3	9	tûtus, -a, -um	safe, protected
+x		3	9	spectô, -âre, -âvî, -âtum	to look, face, look at, consider
+xx		3	9	exspectô, -âre, -âvî, -âtum	"(lit.) to look out; watch, wait, expect"
+xx		3	9	aspiciô, -ere, -spexî, -spectum	to look to/at, behold
+xx		3	9	cônspiciô, -ere, -spexî, -spectum	to catch sight of, behold
+xx		3	9	dêspiciô, -ere, -spexî, -spectum	to look down upon (rare in lit. sense, usually fig.), despise
+xx		3	9	respiciô, -ere, -exî, -ectum	"to look back, regard; (fig.) give heed to, consider"
+xx		3	9	suspiciô, -ere, -pexî, -pectum	to look under; hence, look up to; then, look on with suspicion, suspect
+x		3	9	audiô, -îre, -îvî, -îtum	to hear, listen to
+xx		3	9	auris, -is, f.	ear
+xx	d.	3	9	aura, -ae, f.	air, breeze, gale
+xx	d.	3	9	aurum, -î, n.	"gold; gold plate; money"
+x		3	9	vigilô, -âre, -âvî, -âtum	to be awake, be on guard
+x		3	9	sentiô, -îre, sênsî, sênsum	"to perceive by senses; feel, hear, see; (esp. in fig. sense) perceive"
+xx		3	9	sênsus, -ûs, m.	feeling, emotion, sense (in var. meanings)
+xx		3	9	sententia, -ae, f.	feeling, thinking, opinion, judgment, etc.
+x		3	9	intellegô, -ere, -lêxî, lêctum	"(lit.) to pick out from between; understand, be aware"
+x		3	9	sciô, scîre, scîvî (sciî), scîtum	"to know; know how"
+x		3	9	nesciô, -îre, -îvî, -îtum	to not know, be ignorant
+x		3	9	nôscô, -ere, nôvî, nôtum	"to come to know; (in perf.) know"
+xx		3	9	agnôscô, -ere, agnôvî, agnitum	"(intensive of nosco) to recognize; mark, understand"
+xx		3	9	cognôscô, -ere, -gnôvî, -gnitum	"to become thoroughly acquainted, understand, ascertain, learn, etc.; (legal) examine; (in perf.) know"
+x		3	9	cênseô, -êre, -suî, -sum	"to assess, rate, estimate; propose, determine, decide, think"
+x		3	9	reor, rêrî, ratus sum	"to reckon, calculate; think"
+xx		3	9	reus, -î, m.	the accused person, defendant in a trial
+x		3	9	crêdô, -ere, -didî, -ditum	to believe, trust
+x		3	9	côgitô, -âre, -âvî, -âtum	"(lit.) to drive together; reflect, consider, think"
+xx		3	9	côgitâtiô, -ônis, f.	meditation, thinking
+x		3	9	putô, -âre, -âvî, -âtum	"(reg.) to arrange, set in order; reckon, think; (lit.) trim, clean"
+xx		3	9	arbitror, -ârî, -âtus sum	"(lit.) to serve as referee; consider; think, hold, deem, etc."
+xx		3	9	exîstimô, -âre, -âvî, -âtum	to think, believe
+x		3	9	statuô, -ere, -uî, -ûtum	"to set up, station, fix; (fig.) resolve, determine, etc."
+xx		3	9	cônstituô, -ere, -uî, -ûtum	"to put together, establish, set up, station; (fig.) determine"
+xx		3	9	înstituô, -ere, -uî, -ûtum	"to set up, set on, establish, undertake; equip"
+x		3	9	dêstinô, -âre, -âvî, -âtum	to doom, bind fast to
+x		3	9	sinô, -ere, sîvî, situm	"(reg.) to let go, allow, permit, suffer; (lit.) lay"
+x		3	9	dêsinô, -ere, siî, situm	to leave off, cease, forbear
+x		3	9	volô, velle, voluî, --	to will, wish, be willing
+xx		3	9	nôlô, nôlle, nôluî, --	to be unwilling
+xx		3	9	mâlô, mâlle, mâluî, --	"(lit.) to wish more; prefer"
+xx		3	9	voluntâs, -âtis, f.	wish, desire
+xx		3	9	voluptâs, -âtis, f.	pleasure, enjoyment
+xx	d.	3	9	volô, -âre, -âvî, -âtum	to fly (in many lit. and fig. senses)
+xx		3	9	"volucer, -cris, -cre; (as subst.) volucris, -is, f."	"(adj.) flying, winged; (subst.) bird"
+x		3	9	cônsuêscô, -ere, -suêvî, -suêtum	"to become accustomed; (in perf.) be accustomed"
+xx		3	9	assuêscô, -ere, -suêvî, -suêtum	to become accustomed to
+xx		3	9	cônsuêtûdô, -inis, f.	custom, habit
+x		3	9	soleô, -êre, solitus sum	to be accustomed, wont
+x		3	9	discô, -ere, didicî, --	to learn
+xx		3	9	disciplîna, -ae, f.	"training, instruction; learning, culture, science, discipline"
+x		3	9	doceô, -êre, docuî, doctum	"to teach; inform"
+x		3	9	legô, -ere, lêgî, lêctum	"to gather, pick, choose (in var. lit. and fig. senses); skim the sea, catch with eye/ear"
+xx		3	9	colligô, -ere, -lêgî, -lêctum	to gather together, collect
+xx		3	9	êligô, -ere, -lêgî, -lêctum	to pick out, select
+x		3	9	scrîbô, -ere, scrîpsî, scrîptum	to write
+x		3	9	îgnôrô, -âre, -âvî, -âtum	to be unacquainted with
+x		3	9	"fallô, -ere, fefellî, -- (falsus mostly only used as adj.; dêceptus serves as PPP)"	to deceive
+xx		3	9	fallâx, -âcis	prone to cheat, deceitful
+xx		3	9	falsus, -a, -um	deceptive, false
+x		3	9	dubitô, -âre, -âvî, -âtum	to hesitate, doubt
+xx		3	9	dubius, -a, -um	doubtful
+x		3	10	amô, -âre, -âvî, -âtum	to love
+xx		3	10	amor, -ôris, m.	love
+xx		3	10	amîcitia, -ae, f.	friendship
+xx		3	10	amîcus, -î, m.	friend
+xx		3	10	inimîcus, -a, -um	unfriendly
+x		3	10	foveô, -êre, fôvî, fôtum	"(fig.) to foster, protect; (lit.) keep warm"
+x		3	10	complector, -î, complexus sum	to entwine with, embrace, surround
+x		3	10	nûbô, -ere, nûpsî, nuptum	"to marry (applied to a woman; lit. to veil oneself for marriage)"
+x		3	10	cûrô, -âre, -âvî, -âtum	"to care for; provide for; care to"
+xx		3	10	cûra, -ae, f.	"care, concern (esp. in poetry of love); object of care, i.e. concern, duty"
+xx		3	10	sêcûrus, -a, -um	"free from care, tranquil (in many senses); careless, reckless"
+x		3	10	dîligô, -ere, -lêxî, -lêctum	"to choose, pick out; love, cherish (esp. in partic. pass.)"
+xx		3	10	dîligêns, -entis	careful, diligent (rare except in adv.)
+xx		3	10	dîlêctus, -a, -um	loved
+x		3	10	probô, -âre, -âvî, -âtum	"to find good, approve; prove"
+x		3	10	plaudô, -ere, plausî, plausum	"to beat; flatter, clap"
+x		3	10	faveô, -êre, fâvî, fautum	to favor
+x		3	10	mîror, -ârî, -âtus sum	to wonder at, marvel at
+xx		3	10	mîrus, -a, -um	wonderful, marvelous
+x		3	10	celebrô, -âre, -âvî, -âtum	"to frequent, throng, crowd; celebrate, extol"
+x		3	10	veneror, -âri, -âtus sum	to venerate, worship
+x		3	10	libet, -êre, libuit (libitum est)	it pleases
+xx		3	10	libêns, -entis	willing, with pleasure
+xx		3	10	libîdô, -inis, f.	"desire, longing; esp. passion; lust"
+x		3	10	placeô, -êre, -uî, -itum	to please
+xx		3	10	placidus, -a, -um	quiet, gentle, calm, kindly (both lit. and fig.)
+x		3	10	iuvô, -âre, iûvî, iûtum	"to help, aid, assist; please, delight"
+xx		3	10	iuvenis, -is, mf. (gen. pl. -um)	a youth, young man or woman
+xx		3	10	iuventa, -ae, f.	period of youth, youth
+xx		3	10	iuventûs, -ûtis, f.	"period of youth, youth; (collective) youth, i.e. young men"
+x		3	10	fruor, fruî, frûctus sum (fruitus sum)	to enjoy
+xx		3	10	frûctus, -ûs, m.	"enjoyment, delight; fruit, crops (also in var. fig. meanings)"
+xx		3	10	frûx, frûgis, f. (mostly pl.)	(reg. pl.) fruit of any kind
+x		3	10	gaudeô, -êre, gâvîsus sum	to rejoice
+xx		3	10	gaudium, -î, n.	delight, joy, pleasure
+x		3	10	rîdeô, -êre, rîsî, rîsum	to laugh, laugh at (usually intrans.)
+x		3	10	lûdô, -ere, lûsî, lûsum	"to play; make sport of"
+xx		3	10	lûdus, -î, m.	"game, play; place of play, school"
+x		3	10	salveô, -êre, --, --	to be well
+xx		3	10	salvê (sg.), salvête (pl.)	hail!
+xx		3	10	salûs, -ûtis, f.	"health; safety (in var. senses)"
+xx		3	10	salvus, -a, -um	"sound of health; uninjured, safe; (occasionally) solvent"
+x		3	10	valeô, -êre, -uî, -itûrus	"to be strong (physically); (fig.) excel, be able, have power, be worth"
+xx		3	10	validus, -a, -um	strong
+x		3	10	dêsîderô, -âre, -âvî, -âtum	"to long for, desire greatly; miss"
+xx		3	10	dêsîderium, -î, n.	longing
+x		3	10	optô, -âre, -âvî, -âtum	"to choose, select; wish, desire"
+x		3	10	cupiô, -ere, -îvî, -îtum	to long for, crave, desire
+xx		3	10	cupîdô, -inis, f.	desire, eagerness, craving (often personified)
+xx		3	10	cupidus, -a, -um	eager for, desirous of
+x		3	10	studeô, -êre, -uî, --	to be eager, zealous
+xx		3	10	studium, -î, n.	"eagerness, zeal (in many senses); (pl.) pursuits"
+xx		3	10	studiôsus, -a, -um	eager, zealous
+x		3	10	audeô, -êre, ausus sum	"(lit.) to be eager; dare, venture"
+xx		3	10	audâx, -âcis	"bold, daring; (usually in a bad sense) reckless"
+x		3	10	certô, -âre, -âvî, -âtum	"to make certain, decide (by contest); fight, contend, compete, vie"
+xx		3	10	certâmen, -inis, n.	contest, struggle
+x		3	11	caveô, -êre, câvî, cautum	to be on one's guard, beware
+x		3	11	timeô, -êre, -uî, --	to fear, dread
+xx		3	11	timor, -ôris, m.	fear, apprehension
+x		3	11	vereor, -êrî, veritus sum	to fear, stand in awe of
+x		3	11	metuô, -ere, -uî, (-ûtum)	to fear, apprehend, dread
+xx		3	11	metus, -ûs, m.	fear, apprehension, dread
+x		3	11	horreô, -êre, -uî, --	"to bristle; bristle at, shudder at"
+xx		3	11	horridus, -a, -um	"(lit.) bristling, rough; terrible, fearful"
+x		3	11	terreô, -êre, -uî, -itum	to terrify, frighten
+xx		3	11	terror, -ôris, m.	fright, terror, panic
+x		3	11	patior, -î, passus sum	to permit, endure
+x		3	11	doleô, -êre, doluî, dolitûrus	"to feel pain/grief; grieve"
+xx		3	11	dolor, -ôris, m.	"pain, grief; resentment"
+x		3	11	maereô, -êre, -uî, --	to grieve, mourn
+xx		3	11	maestus, -a, -um	"sad, sorrowful, dejected, etc.; depressing"
+x		3	11	fleô, -êre, -êvî, -êtum	to weep
+x		3	11	pudeô, -êre, -uî, --	"(of personal subjects) to be ashamed, feel shame; to shame, cause/bring shame; (of things as subjects) to be a shame, be cause of shame"
+xx		3	11	pudor, -ôris, m.	"sense of shame, modesty, propriety; sense of honor"
+x		3	11	resistô, -ere, -stitî, --	to take one's stand, hold one's ground, resist
+x		3	11	spernô, -ere, sprêvî, sprêtum	"(reg. in fig. sense) reject, despise, scorn; (lit.) to sever, remove"
+x		3	11	contemnô, -ere, -psî, -ptum	to despise, scorn, disdain
+x		4	1	magnus, -a, -um	great
+xx		4	1	mâior, mâius	greater
+xx		4	1	maximus, -a, -um	greatest
+xx		4	1	magis	more
+xx		4	1	magnitûdô, -înis, f.	greatness, size
+xx		4	1	magister, -trî, m.	"master, chief; steersman, teacher, etc."
+x		4	1	largus, -a, -um	copious, lavish, unstinted
+x		4	1	grandis, -e	large, ponderous
+x		4	1	immênsus, -a, -um	unmeasured, boundless
+x		4	1	ingêns, -gentis	vast, huge, enormous, etc.
+x		4	1	tantus, -a, -um	(adj. of degree) so great, so much
+x		4	1	quantus, -a, -um	"(interr. and rel. num. adj.) how great? as great (correl. of ""tantus"")"
+x		4	1	altus, -a, -um	"high, lofty; deep; (lit.) nourished"
+x		4	1	lâtus, -a, -um	broad, wide
+xx	d.	4	1	latus, -eris, n.	side, flank
+x		4	1	parvus, -a, -um (comp. minor, superl. minimus)	small, little (in Caesar not in positive, and in general rare)
+xx		4	1	minor, minus	smaller, less
+xx		4	1	minimus, -a, -um	smallest, least
+xx		4	1	parum	(adv.) too little
+x		4	1	exiguus, -a, -um	"limited, minute, scanty, little; (lit.) driven out"
+x		4	1	tenuis, -e	"(lit.) stretched; thin, slender (in var. lit. and fig. senses)"
+x		4	1	longus, -a, -um	long, (of distance, occassionally) far
+x		4	1	brevis, -e	short, shallow, brief
+x		4	1	gravis, -e	heavy (in a large variety of fig. uses)
+x		4	1	levis, -e	"light; slight; (fig.) trivial, unimportant"
+xx		4	1	levô, -âre, -âvî, -âtum	"(lit.) to make light; lift; remove; (fig.) lessen, relieve"
+x		4	1	amplus, -a, -um	"large, spacious; (fig.) splendid, glorious (nom. sing. masc. does not occur; positive rare in prose, common in poetry)"
+x		4	1	modicus, -a, -um	"(of size, length, extent, degree) moderate, intermediate; (of behaviour) modest, moderate, temperate; often with accessory notion of restriction or diminution"
+x		4	2	aequus, -a, -um	"level, even, equal; fair, kindly"
+x		4	2	pâr, paris	equal
+xx		4	2	pariter	(adv.) equally
+x		4	2	quot (indecl.)	"(interr. rel. num. adj.) how many? (correl. of ""tot"")"
+x		4	2	omnis, -e	"all, every; as a whole"
+xx		4	2	cûnctus, -a, -um	all together, entire
+xx		4	2	tôtus, -a, -um	whole, entire (in var. senses)
+xx		4	2	tot (indecl.)	(indecl. demonst. num.) so many
+xx		4	2	ûniversus, -a, -um	"all together, universal; (lit.) turned to one"
+x		4	2	multus, -a, -um	"much; (pl.) many"
+xx		4	2	plûs, plûris	more
+xx		4	2	plûrimus, -a, -um	most
+xx		4	2	multitûdô, -inis, f.	"multitude; number, amount, body, force, etc."
+x		4	2	paucus, -a, -um (class. only pl. paucî, -ae, -a)	few
+xx		4	2	paulus, -a, -um	little, small
+x		4	2	rârus, -a, -um	"wide apart, loose, thin (opp. to ""densus""), close; (fig.) rare, seldom, etc."
+x		4	2	nûllus, -a, -um	not any, no one, no
+xx		4	2	ûllus, -a, -um	any, any one (reg. in clauses expressing or implying a negative)
+x		4	2	ûnus, -a, -um	(card. num.) one
+xx		4	2	ûnicus, -a, -um	sole, single, only
+xx		4	2	singulî, -ae, -a	(distrib. num. adj.) one each
+xx		4	2	sôlus, -a, -um	only, alone
+xx		4	2	sôlitûdô, -inis, f.	loneliness, solitude
+xx		4	2	prîmus, -a, -um	(ord. num.) first
+xx		4	2	prior, prius	earlier, preceding, former
+x		4	2	duo, duae, duo	(card. num.) two
+xx		4	2	geminus, -a, -um	"twin; twofold, double, two"
+x		4	2	três, três, tria	(card. num.) three
+xx		4	2	ter	thrice
+xx		4	2	tertius, -a, -um	(ord. num.) third
+x		4	2	quârtus, -a, -um	(ord. num. adj.) fourth
+x		4	2	quînque (indecl.)	(card. num.) five
+x		4	2	sex (indecl.)	(card. num.) six
+x		4	2	septem (indecl.)	(card. num.) seven
+x		4	2	octô (indecl.)	(card. num.) eight
+x		4	2	novem (indecl.)	(card. num.) nine
+x		4	2	decem (indecl.)	(card. num.) ten
+x		4	2	centum (indecl.)	(card. num.) one hundred
+x		4	2	mîlle (sg. indecl., pl. mîlia, -ium n.)	thousand (adj. in sing., subst. in plural)
+x		4	3	âcer, âcris, âcre	"sharp, piercing (always in fig. sense, and usually applied to men, although Cicero applies it also to ""supplicium"")"
+xx		4	3	aciês, -êî, f.	"(lit.) edge; line of battle (Caesar uses it once with ""oculorum"", Cicero with ""auctoritatis""; Vergil uses it alone of ""eyes"", of ""sight, of ""sword."" Otherwise the word is military)"
+x		4	3	firmus, -a, -um	"strong, firm, solid; steadfast"
+xx		4	3	firmô, -âre, -âvî, -âtum	to make firm, strengthen
+x		4	3	mollis, -e	soft, yielding, gentle (both lit. and fig.)
+xx		4	3	lênis, -e	soft, gentle, mild
+xx		4	3	lentus, -a,- um	slow, sluggish, pliant
+xx		4	3	mîtis, -e	mild, gentle
+xx		4	3	tener, -era, -erum	tender (in many senses)
+x		4	3	plênus, -a, -um	full
+xx		4	3	compleô, -êre, -êvî, -êtum	to fill completely
+xx		4	3	expleô, -êre, -êvî, -êtum	to fill out, complete
+xx		4	3	impleô, -êre, -êvî, -êtum	to fill in, fill up (both lit. and fig.)
+x		4	3	inânis, -e	"empty, vacant; (fig.) unsubstantial, vain"
+xx		4	3	vânus, -a, -um	"containing nothing, empty; (fig.) false, deceitful, etc."
+xx		4	3	cavus, -a, -um	"hollow; enveloping"
+x		4	3	dênsus, -a, -um	"thick, close, dense (opp. to ""rarus""); (fig.) thick, murky; frequent"
+xx		4	3	crêber, -bra, -brum	thick, close, frequent
+xx		4	3	frequêns, -entis	"in a large number; often, repeated"
+x		4	3	liquidus, -a, -um	"fluid, liquid; (fig.) limpid, clear, etc."
+x		4	4	albus, -a, -um	"dead white (opp. to ""niger"")"
+xx		4	4	candidus, -a, -um	white, fair
+x		4	4	niger, -gra, -grum	"shining black (opp. to ""candidus"")"
+xx		4	4	âter, âtra, âtrum	"dead black, dark (opp. to ""albus""); (fig.) gloomy, deadly"
+x		4	4	obscûrus, -a, -um	dark, dusky, obscure (both lit. and fig.)
+x		4	4	purpureus, -a, -um	"purple-colored, crimson, red; (fig.) bright"
+x		4	4	pulcher, -chra, -chrum	beautiful (both lit. and fig.)
+x		4	4	pinguis, -e	"fat; rich, fertile, richly-laden, etc."
+x		4	4	nûdus, -a, -um	naked, bare
+x		4	5	celsus, -a, -um	raised high, lofty
+xx		4	5	sublîmis, -e	raised up, elevated, on high (in var. senses)
+x		4	5	medius, -a, -um	mid, middle, central
+x		4	5	plânus, -a, -um	"level; clear"
+x		4	5	înferus, -a, -um	"low; (fig.) low, humble, mean"
+xx		4	5	înfernus, -a, -um	that which is below, infernal
+x		4	5	humilis, -e	"(lit.) on the ground; low; obscure, humble"
+x		4	5	profundus, -a, -um	"deep; (more rarely) high; profound, abysmal, etc."
+x		4	5	extrêmus, -a, -um	outermost, farthest, last, extreme
+x		4	5	sêcrêtus, -a, -um	separated, apart, secret
+x		4	5	prîvâtus, -a, -um	apart, personal, private
+xx		4	5	pûblicus, -a, -um	"public (i.e. belonging to the state); public in general"
+xx				rês pûblica, reî pûblicae, etc.	republic, state, commonwealth
+xx		4	5	commûnis, -e	"common, general; (lit.) having common tasks"
+xx		4	5	proprius, -a, -um	"one's own; peculiar, etc. (in many senses)"
+x		4	6	aeternus, -a, -um	everlasting, eternal
+xx		4	6	immortâlis, -e	immortal
+xx		4	6	perpetuus, -a, -um	"unbroken, perpetual (both of material things and more commonly of time); (lit.) thorough seeking"
+x		4	6	vetus, -eris	"old, of long standing (opp. to ""recens"")"
+xx		4	6	vetustâs, -âtis, f.	"oldness, age; duration"
+xx		4	6	antîquus, -a, -um	"ancient, old-time, former (opp. to ""novus"")"
+xx		4	6	prîscus, -a, -um	old-time, ancient, primitive
+xx		4	6	mâtûrus, -a, -um	"ripe, mature; early, speedy"
+x		4	6	novus, -a, -um	new
+xx		4	6	recêns, -entis	"fresh, new (opp. to ""vetus"")"
+xx		4	6	praesêns, -entis	"that is before one; in sight or at hand; present, in person"
+xx		4	6	assiduus, -a, -um	constant, frequent
+x		4	6	celer, -eris, -ere	swift
+xx		4	6	vêlôx, -ôcis	swift, fleet
+xx		4	6	rapidus, -a, -um	"swift, speedy (of fire, winds, rivers, etc.); (lit.) tearing"
+xx		4	6	citus, -a, -um	"stirred up; swift"
+x		4	6	tardus, -a, -um	slow, sluggish, lingering
+x		4	7	bonus, -a, -um	good
+xx		4	7	bene	(adv.) well
+xx		4	7	benîgnus, -a, -um	kind, friendly
+xx		4	7	melior, -ius	better
+xx		4	7	optimus, -a, -um	best
+x		4	7	pius, -a, -um	dutiful, devoted (in many senses as just, filial, pious, kind, etc.)
+xx		4	7	pietâs, -âtis, f.	sense of duty, devotion, esp. between parents and children
+xx		4	7	impius, -a, -um	impious
+x		4	7	fortis, -e	brave, valiant
+x		4	7	nôbilis, -e	"distinguished, noble; (lit.) knowable"
+x		4	7	lîber, -era, -erum	free
+xx		4	7	lîberâlis, -e	"pertaining to a freeman; noble, generous"
+xx		4	7	lîberô, -âre, -âvî, -âtum	to make free, free, liberate
+xx		4	7	lîbertâs, -âtis, f.	freedom, liberty
+xx	d.	4	7	liber, -brî, m.	"(reg.) book; (lit.) inner bark"
+xx		4	7	libellus, -î, m.	booklet
+x		4	7	sapiêns, -entis	wise, sensible
+xx		4	7	sapientia, -ae, f.	"good sense; wisdom"
+xx		4	7	sânus, -a, -um	sound of health, sane
+x		4	7	nôtus, -a, -um	"(in a good sense) known; (in a bad sense) notorious"
+xx		4	7	notô, -âre, -âvî, notâtum	to note, mark out, watch, notice
+xx		4	7	îgnôtus, -a, -um	unknown
+xx		4	7	clârus, -a, -um	"clear, bright; brilliant, distinguished, famous, etc."
+xx		4	7	praecipuus, -a, -um	"special, particular, excellent; (lit.) taken first"
+xx		4	7	însîgnis, -e	marked, distinguished, conspicuous (both lit. and fig.)
+x		4	7	dîgnus, -a, -um	worthy
+xx		4	7	dîgnitâs, -âtis, f.	worth, rank, reputation, esteem, etc.
+xx		4	7	dîgnor, -ârî, -âtus sum	to deem worthy of, deign
+xx		4	7	indîgnus, -a, -um	unworthy
+x		4	7	vêrus, -a, -um	true
+xx		4	7	vêrô	(adv.) in truth, but
+x		4	7	fêlîx, -îcis	lucky
+xx		4	7	înfêlîx, -îcis	unlucky
+xx		4	7	beâtus, -a, -um	happy, prosperous, blessed, fortunate
+xx		4	7	laetus, -a, -um	glad, joyful (used fig. of animals, countries, etc.)
+xx		4	7	serênus, -a, -um	clear, calm, fair (esp. of weather)
+xx		4	7	contentus, -a, -um	contented, satisfied, content
+x		4	7	prosper(us), -era, -erum	favorable, auspicious
+xx		4	7	dîves, -itis (gen. pl. -um)	rich
+xx		4	7	dîvitiae, -ârum, f. (pl.)	riches
+xx		4	7	dîs, dîtis	rich (classic only superlative)
+xx		4	7	ûber, -eris	"rich, fertile, fruitful; (as noun) teat, udder, breast; fertility"
+x		4	7	dulcis, -e	sweet (in lit. and fig. senses)
+xx		4	7	suâvis, -e	sweet, pleasant, agreeable, grateful, delightful
+xx		4	7	blandus, -a, -um	alluring, charming
+xx		4	7	cârus, -a, -um	dear
+xx		4	7	iûcundus, -a, -um	pleasant, agreeable
+xx		4	7	commodus, -a, -um	"with due measure; suitable, convenient, comfortable"
+x		4	7	pûrus, -a, -um	clean, pure (both lit. and fig.)
+xx		4	7	merus, -a, -um	pure, unmixed
+xx		4	7	integer, -gra, -grum	"untouched; fresh, complete"
+xx		4	7	castus, -a, -um	pure, spotless
+x		4	7	sacer, -cra, -crum	"holy, consecrate; accursed; (lit.) set apart"
+xx		4	7	sacerdôs, -ôtis, mf.	priest, priestess
+xx		4	7	sânctus, -a, -um	sacred, inviolable
+xx		4	7	sollemnis, -e	"(lit.) coming at the completion of a year, annual, stated; ceremonial, solemn, etc."
+xx		4	7	fêstus, -a, -um	festive, festal
+x		4	8	malus, -a, -um	evil
+xx		4	8	vîlis, -e	"cheap, worthless; base"
+xx		4	8	foedus, -a, -um	foul
+xx		4	8	turpis, -e	"ugly, unsightly; disgraceful, foul, etc."
+xx		4	8	improbus, -a, -um	"not good, wicked, depraved, rascally, etc. (opp. of ""bonus"")"
+x		4	8	crûdêlis, -e	cruel, pitiless, ruthless
+xx		4	8	ferus, -a, -um	wild, fierce
+xx	d.	4	8	ferê	almost (reg. follows its word)
+xx		4	8	saevus, -a, -um	fierce, raging, wrathful (in many lit. and fig. senses)
+xx		4	8	dîrus, -a, -um	fearful, awful, portentous, dire
+xx		4	8	sevêrus, -a, -um	"stern, strict; inflexible; fatal"
+xx		4	8	asper, -era, -erum	"rough; (fig.) harsh, bitter"
+xx		4	8	dûrus, -a, -um	hard, tough, harsh
+xx		4	8	vâstus, -a, -um	empty, void, waste, wild, etc.
+x		4	8	miser, -era, -erum	wretched, miserable
+xx		4	8	miseror, -ârî, -âtus sum	to pity, take pity on, commiserate
+xx		4	8	trîstis, -e	sad, solemn, serious (in var. fig. meanings)
+xx		4	8	anxius, -a, -um	"anxious, troubled; (of action) that troubles, makes anxious; troublesome"
+xx		4	8	sollicitus, -a, -um	"thoroughly moved/excited; troubled"
+x		4	8	aeger, -gra, -grum	sick (of both mental and physical ills)
+xx		4	8	fessus, -a, -um	faint, weary, tired
+xx		4	8	lassus, -a, -um	faint, wearied
+x		4	8	caecus, -a, -um	"blind, unseeing; aimless; (fig.) dark, obscure (as ""paries"", ""carcer"")"
+xx		4	8	stultus, -a, -um	foolish, stupid
+xx		4	8	rudis, -e	"(lit.) unwrought, untilled, unformed, rough, raw, wild; (fig.) rude, unpolished, uncultivated, unskilled, awkward, clumsy"
+x		4	8	avidus, -a, -um	craving, eager for, longing for, ardent
+xx		4	8	invîtus, -a, -um	unwilling, reluctant
+x		4	9	tâlis, -e	"such (in many usages; correl. with ""qualis"")"
+xx		4	9	quâlis, -e	"(interr. and rel. adj. pron.) of what kind? (correl. of ""talis"")"
+x		4	9	necesse (only used with esse)	(indecl. adj.) necessary
+xx		4	9	necessitâs, -âtis, f.	necessity, need
+x		4	9	similis, -e	like, similar
+x		4	9	simplex, -icis	simple, single
+x		4	9	varius, -a, -um	diversified, changing, varied, various (in many senses)
+x		4	9	aptus, -a, -um	"(lit.) fitted to, joined to; fit"
+x		4	9	certus, -a, -um	fixed, settled, sure, certain
+xx		4	9	incertus, -a, -um	uncertain
+x		4	9	vehemêns, -entis	"violent, impetuous, strong (Caesar uses adv. only; Cicero only the adj.)"
+x		4	9	frîgidus, -a, -um	"cold (applied by Vergil also to such words as ""horror"", ""mors"", etc.)"
+xx		4	9	frîgus, -oris, n.	cold (also in Vergil of chill caused by fear, etc.)
+x		5	1	ôlim	"at that time; formerly; (rarely) hereafter"
+x		5	1	quondam	formerly, once upon a time
+x		5	1	nûper (superl. nûperrimê)	recently, lately
+x		5	1	simul	"at once, together, at the same time (in prose often with ""atque"" in sense ""as soon as"")"
+x		5	1	iam	"at that time, at this time, now (of relative time opposed to ""nunc"", the actual ""now""); already"
+x		5	1	nunc	now
+x		5	1	prôtinus (prôtenus)	"at once, forthwith; (lit.) forward"
+x		5	1	statim	"immediately, at once; (lit.) as one stands"
+x		5	1	subitô	suddenly, unexpectedly
+x		5	1	repente	suddenly
+x		5	1	mox	soon, presently
+x		5	1	mâne	early, in the morning
+x		5	1	crâs	"tomorrow; (poet.) in the future"
+x		5	1	tandem	"at last, finally; (in impatient questions) pray, pray tell me"
+x		5	1	dênique	"at length, finally; to sum up, in  word; (not uncommon with ""tum"" or ""nunc"")"
+x		5	1	numquam	never
+xx		5	1	umquam (unquam)	"ever, at any time (usually with neg. as stronger than ""numquam"", or after conditional particle)"
+x		5	1	quotiê(n)s	"(interr. rel. num. adv.) how many times? (correl. of ""totiens"")"
+x		5	1	semel	(multipl. num.) once
+x		5	1	iterum	again, for the second time
+x		5	1	rûrsus (rûrsum)	"back, again; (lit.) turned back"
+x		5	1	bis	(mult. num.) twice
+x		5	1	saepe	often
+x		5	1	diû	"long, for a long time (of time opp. to ""longe"" of space"")"
+x		5	1	semper	always, ever
+x		5	1	ûsque	"all the way, up to (reg. followed, sometimes preceded by ""ad"" or ""in"" with acc.)"
+x		5	1	interim	"meanwhile; (lit.) there between"
+xx		5	1	intereâ	"meanwhile; (lit.) there between"
+xx		5	1	interdum	meanwhile
+x		5	1	quandô	"(interr. adv.) when?; (indef. adv. after ""si"", ""ne"", etc.) at some time, at any time"
+xx		5	1	aliquandô	"at some time, at length; (lit.) some when"
+x		5	1	tum	"then (opp. to ""nunc""); (esp. with ""demum"" or ""denique"") finally; (with ""iam"") already"
+xx		5	1	tunc	"then (opp. to ""nunc""; Vergil uses it for ""tum"" before vowels; in prose rare)"
+x		5	2	hîc	here
+xx		5	2	hinc	hence
+xx		5	2	hûc	hither
+xx		5	2	adhûc	up to this (present), thus far 
+x		5	2	ibî (ibi)	there
+xx		5	2	ibîdem (ibidem)	in the same place
+x		5	2	illîc	there
+xx		5	2	illûc	thither
+x		5	2	inde	thence (both of time and space)
+xx		5	2	deinde	"thereupon, then; next in order, furthermore"
+x		5	2	penitus	"inwardly, deeply, far within; thoroughly, utterly"
+x		5	2	forîs	without, abroad
+x		5	2	passim	here and there
+x		5	2	procul	at a distance, afar, from a distance
+x		5	2	ubî (ubi)	"(interr. rel. adv.) where (sometimes strengthened by ""nam""); (temporal conj.) as soon as (sometimes strengthened by ""primum"")"
+x		5	2	quô	to/in which place, whither, where
+x		5	2	unde	(interr. rel. adv.) whence
+xx		5	2	undique	"from all sides, on all sides; (lit.) whencesoever"
+x		5	3	cûr	(interr. adv.) why?
+xx		5	3	quârê (quâ rê)	"(interr.) from what cause? why?; (rel.) by which means, whereby; wherefore, why"
+x		5	3	ergô	"(conj.) therefore (often with question ""quid?""); (prep. with gen.) on account of"
+xx		5	3	igitur	accordingly, consequently, therefore
+xx		5	3	ideô	on that account, for this end
+x		5	3	sîc	in such a manner, so (referring to what precedes or follows)
+xx		5	3	sîcut (sîcutî)	just as
+x		5	3	ita	so (reffering to what precedes or follows)
+xx		5	3	itaque	and so, therefore (reg. at beginning of sentence)
+xx		5	3	item	"likewise; (lit.) in that way"
+x		5	3	tam	(demonst. adv. of degree) so
+xx		5	3	tamquam	so as, just as
+x		5	3	quam	"(interr. and rel. adv.) how? as; (after comparative) than; (with superl.) as--possible"
+xx		5	3	quamvîs	however you like, although
+x		5	3	satis	(indecl. adv. and adj.) enough, sufficient
+x		5	3	nimis	(adv.) too, too much
+xx		5	3	nimius, -a, -um	(adj.) too much, excessive
+x		5	3	plêrumque	for the most part, generally
+x		5	3	frûstrâ	in vain
+x		5	4	nôn	"not; (""~ dum"") not yet; (""~ iam"") no longer"
+xx		5	4	haud	"not (reg. with single word, esp. in phrases like ""~ scio"" and in litotes)"
+xx		5	4	nôndum	not yet
+x		5	4	nêve (neu)	and not, nor
+xx		5	4	nêve ... nêve (neu ... neu)	neither...nor
+x		5	4	forsitan	perhaps, perchance
+x		5	4	paene	almost
+xx		5	4	ferê	almost (regl. follows its word)
+xx	d.	5	4	ferus, -a, -um	wild, fierce
+x		5	4	vix	"hardly, scarcely, barely; (sometimes with ""dum"") hardly yet"
+x		5	4	modo	"(adv.) in a measure, in a (limited) manner; only, but (of manner); just, just now (of time)"
+x		5	4	saltem	at any rate, at least
+x		5	4	îmmô	"nay, on the contrary; (often with ""vero"") truly"
+x		5	4	tamen	(disjunctive conj.) still, nevertheless, notwithstanding
+x		6	1	ecce	lo! behold!
+x		6	1	heu (êheu or eheu)	alas!
+x		6	1	iô	"(expressing joy) ho! hurrah!; (expressing pain or grief) Oh! ah!; (calling attention) see, look, mark, behold"
+x		6	1	ô	oh! ah!
+x		6	1	scîlicet	"one may know; certainly, of course, forsooth (often ironical)"
+x		6	1	quippe	"indeed, surely; (sometimes ironically) to be sure, indeed, forsooth"
+x		7	1	et	(co-ordinating conj.) and
+xx		7	1	-que	(enclitic cop. conj.) and (reg. connects ideas that belong together)
+x		7	1	etiam	"(lit.) and already; also, even"
+x		7	1	quoque	also, too
+x		7	1	atque (ac)	"(copulative conj.) and in addition, and also, and; (after comparatives) than; (""simul ~"") as soon as"
+x		7	1	at	(advers. conj.) but, but yet (esp. in rejoinders and apodoses)
+x		7	1	sed	(advers. conj.) but
+x		7	1	aut	(disjunct. conj.) or (excluding alternative)
+x		7	1	autem	(advers. conj.) moreover, but, however (always postpositive)
+x		7	1	vel	"or (implying choice); even"
+xx				vel ... vel	whether...or
+xx		7	1	-ve	or (enclitic and reg. appended to first word in a clause)
+xx		7	1	velut (velutî)	even as, like as, just as
+x		7	1	nam (or namque as a stronger variant)	"(causal conj.) for; (also particle appended to inter. words) indeed, really"
+x		7	1	enim	(postpositive conj.) for, verily, you see
+x		7	1	quidem	(enclitic adv.) certainly, at least
+xx	d.	7	1	quîdam, quaedam, quiddam (subst., quoddam, adj.)	(indef. pron.) a certain one, some one
+x		7	1	an	"or (introducing second part of disjunctive question, after ""utrum"" or ""-ne""; occasionally it seems to be used as a simple interrogative particle (e.g. Vergil)"
+x		7	1	nec (neque)	and not, nor, neither
+x		7	1	nê	"(neg. final particle) lest, that not; (with verbs of fear) lest"
+xx		7	1	-ne	enclitic interrog. particle, asking for information
+x		7	1	ut (utî)	"(interr. rel. adv.) how (not in Caesar); (comp.) like, as; (often with correlatives as ""ita"", ""sic"") so; (temporal) as soon as (sometimes strengthened by ""primum""); (final) in order that; (consecutive or result) so as to, so that"
+xx		7	1	utinam	"would that, O that (introducing wishes in the subj.); (lit.) how that"
+x		7	1	cum	"(conj.) as (soon as) with indic. perf. (rarely hist. pres. or pluperf.); when (of time, with any tense of indic.; of circumstance, with imperf. or pluperf. subj.; (of cause) as, since (with subj.); (of concession) although (with subj.)"
+x		7	1	dum	"(conj.) while (with indic.); until (with subj.); provided that (with subj., often supported by ""modo"")"
+x		7	1	dônec	until
+x		7	1	quoniam	(conj.) since, whereas (with indic.)
+x		7	1	quia	(conj.) because (with the indic. of the evident reason)
+x		7	1	quod	"(conj. in causal sentences) because; (in object or substantive sentences) the fact that, as for the fact that, that"
+x		7	1	quamquam	however, although (with indic.)
+x		7	1	sî	if
+xx		7	1	sîve (seu)	if (alternate condition)
+xx				sîve ... sîve	whether...or
+xx		7	1	quasi	as if
+xx		7	1	nisî (nisi)	"(lit.) not if; if not; (after a neg.) unless, except; ""si"" is sometimes added"
+xx		7	1	etsî	even if, although (with indic.)
+x		7	1	quîn	"nay indeed (esp. with ""etiam""); (conj. with subj.) but that (after verbs of preventing, etc., if neg. or interr.); (lit.) why not? (interr. or rel.) "
+x		8	1	ante	"(adv. of space and time); before (often with abl. of measure); (prep. with acc.) before (of space or time)"
+xx		8	1	anteâ	(adv.) before that, previously, hitherto
+x		8	1	prae	"(prep. with abl.) (lit.) in front of; in comparison with; (with neg.) by reason of (preventing cause); (in composition with adj. and adv.) very"
+xx		8	1	praeter	"(prep. with acc.) by, along, past; (fig.) besides, except, contrary to"
+xx		8	1	praetereâ	besides, moreover
+x		8	1	prô	"(prep. with abl.) (lit.) in front of (i.e. with back to; rare except in military phrases); in behalf of; in proportion to"
+xx		8	1	prope	"(adv.) near; (fig.) nearly, almost"
+xx		8	1	proximus, -a, -um	nearest
+xx		8	1	propinquus, -a, -um	"(lit.) near, close; (fig.) near, relative, kinsman"
+x		8	1	propter	"(prep. with acc.) on account of; (adv., very rare) near"
+xx		8	1	ob	"(prep. with acc.) (lit.) against, facing; (but reg.) on account of; in classical prose only in phrases with ""rem"", ""causam"", etc., otherwise ""propter"""
+x		8	1	ad	"(prep. with acc.) (of motion whither) to, up to; (of direction) towards; (of respect) for, with regard to; (of manner) after, according to; (of place) at; (of time) at; (with numberals) about; (of purpose) for"
+x		8	1	in	"I. Prep. with acc. or abl.: (with acc. of place whither) into the midst of; (with abl. of place where) in, on. II. Negative prefix used with adj., adv., and participles, ""un-"". III. (intensive prefix) very "
+x		8	1	inter	"(prep. with acc.) between (of place where); (of time) during"
+x		8	1	apud	"(prep. with acc.) near (of place); (reg. of persons) in the presence of"
+x		8	1	circum	(adv. and prep. with acc.) around, around about, in the neighborhood of, near
+xx		8	1	circâ	(adv. and prep. with acc.) around, round about
+x		8	1	contrâ	(adv. and prep. with acc.) against, opposite
+x		8	1	super	"(adv. and prep. with acc. and abl.) over, upon; concerning, for ""de""; (adv.) moreover"
+xx		8	1	suprâ	(adv. and prep. with acc.) above, beyond (of place and time)
+xx		8	1	superior, -ius	"(of place) higher, upper; (fig.) former, past, previous, preceding; (of quality, condition, number) higher, more distinguished, greater, superior"
+xx		8	1	suprêmus, -a, -um	"highest, loftiest, topmost; last, final, etc."
+xx		8	1	superô, -âre, -âvî, -âtum	to overcome, surpass, defeat
+xx		8	1	superbus, -a, -um	"overbearing; proud, haughty, etc."
+x		8	1	sub	"(prep. with acc. or abl.) under, close to (of place); (with acc.) towards (of time)"
+xx		8	1	înfrâ	(adv. and prep. with acc.) below
+x		8	1	per	"(prep. with acc.) through (of space, time, cause, instrument, manner); (also adv. in composition with adverbs and adjectives) very"
+x		8	1	extrâ	(prep. with acc.) outside of, beyond
+x		8	1	sine	"(prep. with abl.) without (esp. in neg. phrases instead of ""cum"")"
+x		8	1	â (ab)	"(prep. with abl.) (of place whence) from; so in phrases as ""~ tergo"", from (on) the rear, etc.; (of cause) from; (of agent) by; (of remote origin) from; (of time) from"
+x		8	1	dê	"(prep. with abl.) (of place) down from, from (esp. with compounds of ""de"" and ""ex""); (of source and origin) from; (of object) concerning; of the whole ""from"" which a part is taken"
+x		8	1	ultrâ	(adv. and prep. with acc.) beyond
+xx		8	1	ulterior, -ius	more, beyond, farther
+xx		8	1	ultimus, -a, -um	farthest (of space, time, quality, etc.)
+x		8	1	ê (ex)	"(prep. with abl.) (of place) out of, from; (of origin) from; (of reference) according to"
+x		8	1	post	(adv. and prep. with acc.) after (both of place and more often time)
+xx		8	1	posteâ	"thereafter, afterwards (sometimes followed by ""-quam"")"
+xx		8	1	postquam	(conj.) after
+xx		8	1	posterus, -a, -um	next, later, subsequent
+xx		8	1	postrêmus, -a, -um	"hindmost, the last; end or last part of any thing; (fig.) the last, lowest, basest, meanest, worst"
+x		8	1	con- (com-)	(prefix) together
+x		8	1	dis-	(prefix) apart, not
+x		8	1	re- (red-)	(prefix) back, again
+x		8	1	trâns- (trâ-)	(prefix) across

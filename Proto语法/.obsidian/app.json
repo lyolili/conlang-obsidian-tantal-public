@@ -1,0 +1,18 @@
+{
+  "promptDelete": false,
+  "readableLineLength": true,
+  "trashOption": "system",
+  "newFileLocation": "current",
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "alwaysUpdateLinks": true,
+  "spellcheck": true,
+  "tabSize": 3,
+  "showLineNumber": false,
+  "strictLineBreaks": false,
+  "focusNewTab": true
+}

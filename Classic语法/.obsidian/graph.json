@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:句法  ",
+      "color": {
+        "a": 1,
+        "rgb": 15037299
+      }
+    },
+    {
+      "query": "path:格  ",
+      "color": {
+        "a": 1,
+        "rgb": 16098913
+      }
+    },
+    {
+      "query": "path:词法  ",
+      "color": {
+        "a": 1,
+        "rgb": 16242302
+      }
+    },
+    {
+      "query": "path:词汇  ",
+      "color": {
+        "a": 1,
+        "rgb": 10868391
+      }
+    },
+    {
+      "query": "path:时态  ",
+      "color": {
+        "a": 1,
+        "rgb": 9489145
+      }
+    },
+    {
+      "query": "path:杂七杂八  ",
+      "color": {
+        "a": 1,
+        "rgb": 7368816
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.20446114798907,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.3770760579039723,
+  "close": true
+}

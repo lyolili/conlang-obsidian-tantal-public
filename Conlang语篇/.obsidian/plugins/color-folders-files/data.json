@@ -1,0 +1,14 @@
+{
+  "styles": {
+    "@词典": {
+      "backgroundColor": "#9f5050",
+      "textColor": "#ffffff",
+      "isBold": false,
+      "isItalic": false,
+      "applyToSubfolders": false,
+      "applyToFiles": false
+    }
+  },
+  "presets": {},
+  "presetOrder": []
+}

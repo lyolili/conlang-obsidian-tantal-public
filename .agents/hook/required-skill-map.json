@@ -1,0 +1,193 @@
+{
+  "always_read": [
+    "AGENTS.md"
+  ],
+  "stage_patterns": {
+    "middle": "(?<![a-z])middle(?![a-z])|中期词典|中期语法|中期阶段|中古词典|中古语法|中古阶段|后期词典|后期语法|后期阶段",
+    "proto": "(?<![a-z])proto(?![a-z])|原始词典|原始语法|原始阶段",
+    "classic": "(?<![a-z])classic(?![a-z])|古典词典|古典语法|古典阶段"
+  },
+  "local_scope_hints": [
+    {
+      "pattern": "神话|Conlang神话灵感|创世|神祇|祭仪|习俗|历法|禁忌",
+      "agents_file": "Conlang神话灵感/AGENTS.md",
+      "note": "若目标位于 Conlang神话灵感/，请先读 Conlang神话灵感/AGENTS.md 并以本地规则为准，勿直接套用外层造词流程。"
+    }
+  ],
+  "rules": [
+    {
+      "name": "assistant_discipline",
+      "patterns": [
+        "hook",
+        "agent",
+        "client",
+        "cli",
+        "prompt",
+        "wrapper",
+        "提示词",
+        "规则系统",
+        "工作流",
+        "纪律",
+        "门禁",
+        "skill"
+      ],
+      "skills": [
+        ".agents/guides/Obsidian维护与审计/SKILL.md"
+      ]
+    },
+    {
+      "name": "wordbuilding",
+      "patterns": [
+        "造词",
+        "词根",
+        "根词",
+        "派生",
+        "复合词",
+        "借词",
+        "语义群",
+        "词形",
+        "单词化",
+        "造词计划"
+      ],
+      "skills": [
+        ".agents/guides/造词与阶段指南/SKILL.md"
+      ]
+    },
+    {
+      "name": "wordlists",
+      "patterns": [
+        "词表",
+        "概念表",
+        "核心词",
+        "基础词",
+        "空缺",
+        "覆盖",
+        "错链",
+        "漏链",
+        "补链",
+        "未收录",
+        "造词计划"
+      ],
+      "skills": [
+        ".agents/guides/词表与造词计划/SKILL.md"
+      ]
+    },
+    {
+      "name": "etymology",
+      "patterns": [
+        "词源",
+        "祖语",
+        "重构",
+        "同源",
+        "古典语言",
+        "借入",
+        "借词",
+        "借词合理性"
+      ],
+      "skills": [
+        ".agents/guides/词源与文化考据/SKILL.md"
+      ]
+    },
+    {
+      "name": "culture",
+      "patterns": [
+        "文化",
+        "世界观",
+        "文明",
+        "年代",
+        "地理",
+        "接触史",
+        "历史设定",
+        "时代合理"
+      ],
+      "skills": [
+        ".agents/guides/词源与文化考据/SKILL.md",
+        ".agents/guides/造词与阶段指南/SKILL.md"
+      ]
+    },
+    {
+      "name": "phonology",
+      "patterns": [
+        "音韵",
+        "音系",
+        "拼写",
+        "字母",
+        "节拍",
+        "发音",
+        "音变",
+        "输入法"
+      ],
+      "skills": [
+        ".agents/guides/音韵与语篇/SKILL.md"
+      ]
+    },
+    {
+      "name": "translation",
+      "patterns": [
+        "翻译",
+        "语篇",
+        "gloss",
+        "逐词",
+        "短文",
+        "原文"
+      ],
+      "skills": [
+        ".agents/guides/音韵与语篇/SKILL.md"
+      ]
+    },
+    {
+      "name": "maintenance",
+      "patterns": [
+        "修改",
+        "修正",
+        "修复",
+        "维护",
+        "模板",
+        "dataview",
+        "hook",
+        "日志",
+        "双链",
+        "链接",
+        "批量",
+        "格式",
+        "frontmatter",
+        "同步",
+        "移动文件",
+        "造词计划"
+      ],
+      "skills": [
+        ".agents/guides/Obsidian维护与审计/SKILL.md"
+      ]
+    },
+    {
+      "name": "audit",
+      "patterns": [
+        "审计",
+        "体检",
+        "检查",
+        "复查",
+        "审查",
+        "冲突",
+        "一致性",
+        "不合理"
+      ],
+      "skills": [
+        ".agents/guides/Obsidian维护与审计/SKILL.md"
+      ]
+    },
+    {
+      "name": "stage_evolution",
+      "patterns": [
+        "跨阶段",
+        "阶段演化",
+        "历史阶段",
+        "继承",
+        "迁移",
+        "镜像"
+      ],
+      "skills": [
+        ".agents/guides/造词与阶段指南/SKILL.md"
+      ]
+    }
+  ]
+}
